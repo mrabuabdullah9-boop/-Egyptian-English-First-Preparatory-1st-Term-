@@ -1,0 +1,2072 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Egyptian First Preparatory • Grade 7 — First Semester | Prepared by Mr. Khalil Mohammed</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700;800&amp;family=Playfair+Display:ital,wght@0,700;1,600;1,700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<style>
+  :root {
+    --navy-950: #060d1f;
+    --navy-900: #0b1936;
+    --blue-800: #1e3a8a;
+    --blue-600: #2563eb;
+    --blue-500: #3b82f6;
+    --teal-700: #0f766e;
+    --teal-500: #14b8a6;
+    --gold-500: #eab308;
+    --gold-400: #facc15;
+    --gold-300: #fde047;
+    --gold-soft: #fef9c3;
+    --bg: #eef2f7;
+    --card: #ffffff;
+    --text: #0f172a;
+    --muted: #475569;
+    --border: #dce4ee;
+    --success: #15803d;
+    --success-bg: #dcfce7;
+    --danger: #b91c1c;
+    --danger-bg: #fee2e2;
+    --shadow-lg: 0 20px 38px -12px rgba(6, 13, 31, 0.14), 0 8px 16px -8px rgba(6, 13, 31, 0.06);
+    --shadow-md: 0 10px 22px -6px rgba(15, 23, 42, 0.08), 0 4px 8px -4px rgba(15, 23, 42, 0.04);
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background: radial-gradient(circle at top right, #e0e7ff 0%, var(--bg) 42%, #e6fffa 100%);
+    background-attachment: fixed;
+    color: var(--text);
+    font-family: 'Plus Jakarta Sans', 'Alexandria', 'Segoe UI', Tahoma, sans-serif;
+    line-height: 1.65;
+    min-height: 100vh;
+  }
+
+  /* Deep-Sea Sail & Horizon Hero Header */
+  header.hero {
+    background: radial-gradient(circle at 82% 20%, rgba(56, 189, 248, 0.24) 0%, transparent 45%),
+                radial-gradient(circle at 15% 85%, rgba(20, 184, 166, 0.22) 0%, transparent 48%),
+                linear-gradient(135deg, #040b1a 0%, #0b2447 45%, #114b5f 82%, #0d3b66 100%);
+    color: #ffffff;
+    padding: 38px 22px 54px;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 2px solid rgba(250, 204, 21, 0.5);
+  }
+
+  /* Flowing Nautical Sail Waves SVG Backdrop */
+  .hero-waves {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    opacity: 0.42;
+    z-index: 1;
+  }
+
+  .hero-inner {
+    max-width: 1220px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: 1.38fr 0.82fr;
+    gap: 28px;
+    align-items: center;
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(250, 204, 21, 0.38);
+    padding: 5px 15px;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    margin-bottom: 12px;
+    color: var(--gold-300);
+  }
+
+  .hero-copy h1 {
+    font-size: 2.18rem;
+    font-weight: 800;
+    line-height: 1.22;
+    margin-bottom: 10px;
+    letter-spacing: -0.4px;
+    text-shadow: 0 2px 14px rgba(2, 8, 23, 0.45);
+  }
+
+  .hero-copy p {
+    font-size: 0.98rem;
+    color: rgba(241, 245, 249, 0.92);
+    max-width: 650px;
+    margin-bottom: 16px;
+  }
+
+  /* Smart Unit Progress Bar inside Hero */
+  .hero-progress-wrap {
+    background: rgba(6, 15, 36, 0.55);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(148, 163, 184, 0.28);
+    border-radius: 14px;
+    padding: 11px 16px;
+    max-width: 610px;
+  }
+
+  .hero-progress-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #e2e8f0;
+    margin-bottom: 6px;
+    gap: 10px;
+  }
+
+  .hero-progress-pct {
+    color: var(--gold-300);
+    font-weight: 800;
+  }
+
+  .hero-progress-track {
+    width: 100%;
+    height: 8px;
+    background: rgba(255, 255, 255, 0.14);
+    border-radius: 999px;
+    overflow: hidden;
+  }
+
+  .hero-progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #38bdf8 0%, #2dd4bf 55%, #facc15 100%);
+    border-radius: 999px;
+    transition: width 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  /* Glassmorphic Spotlight Signature Card */
+  .signature-card {
+    background: linear-gradient(145deg, rgba(255, 255, 255, 0.16) 0%, rgba(15, 23, 42, 0.42) 100%);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    color: #ffffff;
+    border-radius: 20px;
+    padding: 18px 26px;
+    text-align: center;
+    border: 1.5px solid rgba(250, 204, 21, 0.65);
+    box-shadow: 0 18px 36px rgba(2, 6, 23, 0.45), 0 0 28px rgba(56, 189, 248, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.32);
+    position: relative;
+    max-width: 340px;
+    justify-self: end;
+    transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+  }
+
+  .signature-card:hover {
+    transform: translateY(-3px);
+    border-color: #fde047;
+    box-shadow: 0 22px 42px rgba(2, 6, 23, 0.55), 0 0 36px rgba(250, 204, 21, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  }
+
+  .sig-row-top {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #cbd5e1;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 3px;
+  }
+
+  .star-gold {
+    color: #facc15;
+    font-size: 0.95rem;
+    line-height: 1;
+    filter: drop-shadow(0 0 6px rgba(250, 204, 21, 0.6));
+  }
+
+  .sig-name {
+    font-family: 'Playfair Display', 'Georgia', 'Times New Roman', serif;
+    font-style: italic;
+    font-weight: 700;
+    font-size: 1.34rem;
+    color: #ffffff;
+    text-shadow: 0 2px 10px rgba(250, 204, 21, 0.3);
+    line-height: 1.32;
+    margin: 4px 0 6px;
+    letter-spacing: 0.3px;
+  }
+
+  .sig-star-bottom {
+    color: #facc15;
+    font-size: 0.95rem;
+    line-height: 1;
+    filter: drop-shadow(0 0 6px rgba(250, 204, 21, 0.6));
+  }
+
+  /* Sticky Control Bar */
+  .controls-bar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 20px;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+  }
+
+  .controls-inner {
+    max-width: 1220px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .unit-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .tab-btn {
+    border: 1px solid var(--border);
+    background: #f8fafc;
+    color: var(--text);
+    padding: 8px 13px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 0.86rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .tab-btn:hover {
+    background: #e0e7ff;
+    border-color: var(--blue-500);
+    transform: translateY(-1px);
+  }
+
+  .tab-btn.active {
+    background: linear-gradient(135deg, var(--blue-800), var(--blue-600));
+    color: #ffffff;
+    border-color: var(--blue-800);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+  }
+
+  .tools-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .search-wrap {
+    display: inline-flex;
+    align-items: center;
+    background: #ffffff;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 2px 6px 2px 12px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+
+  .search-wrap:focus-within {
+    border-color: var(--blue-600);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+  }
+
+  .search-box {
+    border: none;
+    outline: none;
+    font-size: 0.9rem;
+    width: 195px;
+    padding: 6px 4px;
+    background: transparent;
+    color: var(--text);
+  }
+
+  .voice-btn {
+    border: none;
+    background: #eff6ff;
+    color: var(--blue-800);
+    border-radius: 8px;
+    width: 34px;
+    height: 32px;
+    font-size: 1rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+  }
+
+  .voice-btn:hover {
+    background: var(--blue-600);
+    color: #ffffff;
+  }
+
+  .voice-btn.listening {
+    background: #dc2626;
+    color: #ffffff;
+    animation: pulseMic 1.1s infinite;
+  }
+
+  @keyframes pulseMic {
+    0% { box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.55); }
+    70% { box-shadow: 0 0 0 9px rgba(220, 38, 38, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(220, 38, 38, 0); }
+  }
+
+  .voice-status {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--teal-700);
+    min-width: 10px;
+  }
+
+  .tool-btn {
+    padding: 8px 12px;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.84rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: all 0.2s ease;
+  }
+
+  .tool-btn:hover {
+    background: #f1f5f9;
+    border-color: #94a3b8;
+  }
+
+  .tool-btn.active-toggle {
+    background: var(--gold-soft);
+    border-color: var(--gold-500);
+    color: #854d0e;
+  }
+
+  /* Main Layout */
+  .container {
+    max-width: 1220px;
+    margin: 28px auto;
+    padding: 0 18px 64px;
+  }
+
+  .unit-banner {
+    background: var(--card);
+    border-left: 6px solid var(--blue-800);
+    border-radius: 16px;
+    padding: 22px 26px;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow-md);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .unit-banner h2 {
+    font-size: 1.55rem;
+    font-weight: 800;
+    color: var(--blue-800);
+  }
+
+  .ar-subtitle {
+    display: block;
+    font-family: 'Alexandria', sans-serif;
+    font-size: 1.02rem;
+    color: var(--teal-700);
+    font-weight: 700;
+    margin-top: 2px;
+  }
+
+  .unit-stats {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .stat-pill {
+    background: #eff6ff;
+    color: var(--blue-800);
+    border: 1px solid #bfdbfe;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 800;
+  }
+
+  .section-card {
+    background: var(--card);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border);
+  }
+
+  .section-title {
+    font-size: 1.18rem;
+    font-weight: 800;
+    color: var(--text);
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #f1f5f9;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .section-tag {
+    font-size: 0.78rem;
+    background: #e0f2fe;
+    color: #0369a1;
+    padding: 4px 11px;
+    border-radius: 999px;
+    font-weight: 800;
+  }
+
+  /* Vocabulary Cards */
+  .vocab-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
+    gap: 15px;
+  }
+
+  .vocab-card {
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 15px 17px;
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .vocab-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--blue-500);
+    box-shadow: 0 12px 24px rgba(37, 99, 235, 0.11);
+  }
+
+  .vocab-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+
+  .word-en {
+    font-size: 1.12rem;
+    font-weight: 800;
+    color: var(--blue-800);
+  }
+
+  .pos-tag {
+    font-size: 0.72rem;
+    background: #e2e8f0;
+    color: #334155;
+    padding: 2px 7px;
+    border-radius: 6px;
+    font-weight: 800;
+    margin-left: 6px;
+  }
+
+  .word-ar {
+    font-family: 'Alexandria', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--teal-700);
+    direction: rtl;
+    text-align: right;
+    margin-bottom: 8px;
+  }
+
+  .word-def {
+    font-size: 0.85rem;
+    color: var(--muted);
+    border-top: 1px dashed #cbd5e1;
+    padding-top: 7px;
+  }
+
+  .speak-btn {
+    background: #eff6ff;
+    color: var(--blue-800);
+    border: 1px solid #bfdbfe;
+    border-radius: 9px;
+    padding: 5px 10px;
+    font-size: 0.84rem;
+    font-weight: 800;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.16s ease;
+    flex-shrink: 0;
+  }
+
+  .speak-btn:hover {
+    background: var(--blue-800);
+    color: #ffffff;
+    border-color: var(--blue-800);
+  }
+
+  .speak-btn:active {
+    transform: scale(0.95);
+  }
+
+  /* Tables */
+  .table-wrap {
+    overflow-x: auto;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+  }
+
+  th {
+    background: var(--navy-900);
+    color: #ffffff;
+    padding: 12px 15px;
+    font-size: 0.9rem;
+    font-weight: 800;
+  }
+
+  td {
+    padding: 12px 15px;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.94rem;
+    vertical-align: middle;
+  }
+
+  tr:nth-child(even) td {
+    background: #f8fafc;
+  }
+
+  tr:last-child td {
+    border-bottom: none;
+  }
+
+  .cell-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .ar-inline {
+    font-family: 'Alexandria', sans-serif;
+    color: var(--teal-700);
+    font-weight: 700;
+    font-size: 0.88rem;
+    display: block;
+    margin-top: 2px;
+  }
+
+  /* Prepositions */
+  .prep-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+    gap: 12px;
+  }
+
+  .prep-item {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--teal-700);
+    border-radius: 12px;
+    padding: 12px 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .prep-en {
+    font-weight: 800;
+    color: var(--text);
+    font-size: 0.98rem;
+  }
+
+  .prep-ar {
+    font-family: 'Alexandria', sans-serif;
+    color: var(--teal-700);
+    font-weight: 700;
+    font-size: 0.9rem;
+    margin-top: 2px;
+  }
+
+  /* Hide Arabic Mode */
+  body.hide-arabic .word-ar,
+  body.hide-arabic .ar-inline,
+  body.hide-arabic .prep-ar,
+  body.hide-arabic .ar-subtitle {
+    filter: blur(6px);
+    user-select: none;
+    transition: filter 0.2s ease;
+  }
+
+  body.hide-arabic .word-ar:hover,
+  body.hide-arabic .ar-inline:hover,
+  body.hide-arabic .prep-ar:hover {
+    filter: none;
+  }
+
+  /* Interactive Quiz */
+  .quiz-box {
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    border: 2px solid #cbd5e1;
+    border-radius: 18px;
+    padding: 26px;
+    margin-top: 28px;
+    box-shadow: var(--shadow-lg);
+  }
+
+  .quiz-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    padding-bottom: 14px;
+    border-bottom: 2px solid #e2e8f0;
+  }
+
+  .quiz-header h3 {
+    font-size: 1.32rem;
+    font-weight: 800;
+    color: var(--blue-800);
+  }
+
+  .progress-pill {
+    background: #eff6ff;
+    color: var(--blue-800);
+    border: 1px solid #bfdbfe;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-weight: 800;
+    font-size: 0.88rem;
+  }
+
+  .q-card {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px 18px;
+    margin-bottom: 14px;
+    transition: border-color 0.2s ease;
+  }
+
+  .q-card.card-correct {
+    border-color: var(--success);
+    background: #f0fdf4;
+  }
+
+  .q-card.card-wrong {
+    border-color: var(--danger);
+    background: #fef2f2;
+  }
+
+  .q-card.card-unanswered {
+    border-color: #f59e0b;
+    background: #fffbeb;
+  }
+
+  .q-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+
+  .q-text {
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--text);
+  }
+
+  .options-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 10px;
+  }
+
+  .opt-btn {
+    text-align: left;
+    padding: 10px 14px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 10px;
+    background: #f8fafc;
+    color: var(--text);
+    font-size: 0.93rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.16s ease;
+  }
+
+  .opt-btn:hover:not(:disabled) {
+    background: #e0e7ff;
+    border-color: var(--blue-500);
+  }
+
+  .opt-btn.selected {
+    background: #dbeafe;
+    border-color: var(--blue-800);
+    color: var(--blue-900);
+    box-shadow: inset 0 0 0 1px var(--blue-800);
+  }
+
+  .opt-btn.correct-ans {
+    background: var(--success-bg) !important;
+    border-color: var(--success) !important;
+    color: #14532d !important;
+    font-weight: 800;
+  }
+
+  .opt-btn.wrong-ans {
+    background: var(--danger-bg) !important;
+    border-color: var(--danger) !important;
+    color: #7f1d1d !important;
+  }
+
+  .q-feedback {
+    margin-top: 10px;
+    font-size: 0.88rem;
+    font-weight: 700;
+  }
+
+  .quiz-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    margin-top: 16px;
+  }
+
+  .check-btn {
+    background: linear-gradient(135deg, var(--blue-800), var(--blue-600));
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 11px;
+    font-weight: 800;
+    font-size: 0.96rem;
+    cursor: pointer;
+    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.28);
+    transition: transform 0.15s ease, opacity 0.15s ease;
+  }
+
+  .check-btn:hover {
+    transform: translateY(-1px);
+    opacity: 0.96;
+  }
+
+  .reset-btn {
+    background: #ffffff;
+    color: var(--teal-700);
+    border: 2px solid var(--teal-700);
+    padding: 10px 20px;
+    border-radius: 11px;
+    font-weight: 800;
+    font-size: 0.94rem;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+
+  .reset-btn:hover {
+    background: var(--teal-700);
+    color: #ffffff;
+  }
+
+  .result-banner {
+    margin-top: 18px;
+    padding: 16px 20px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #eff6ff 0%, #f0fdf4 100%);
+    border: 1.5px solid #93c5fd;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .result-score {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: var(--blue-800);
+  }
+
+  .result-msg {
+    font-family: 'Alexandria', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--success);
+  }
+
+  footer.site-footer {
+    text-align: center;
+    padding: 26px 20px;
+    color: var(--muted);
+    font-size: 0.9rem;
+    border-top: 1px solid var(--border);
+    background: #ffffff;
+  }
+
+
+  /* Distinct color identity per unit tab */
+  .tab-btn.u-unit1 { background: linear-gradient(135deg, #eff6ff, #dbeafe); border-color: #93c5fd; color: #1e3a8a; }
+  .tab-btn.u-unit2 { background: linear-gradient(135deg, #f0fdfa, #ccfbf1); border-color: #5eead4; color: #0f766e; }
+  .tab-btn.u-unit3 { background: linear-gradient(135deg, #fffbeb, #fef3c7); border-color: #fcd34d; color: #92400e; }
+  .tab-btn.u-unit4 { background: linear-gradient(135deg, #f0fdf4, #dcfce7); border-color: #86efac; color: #166534; }
+  .tab-btn.u-unit5 { background: linear-gradient(135deg, #f5f3ff, #ede9fe); border-color: #c4b5fd; color: #5b21b6; }
+  .tab-btn.u-unit6 { background: linear-gradient(135deg, #fff1f2, #ffe4e6); border-color: #fda4af; color: #9f1239; }
+  .tab-btn.u-expansion { background: linear-gradient(135deg, #ecfeff, #cffafe); border-color: #67e8f9; color: #155e75; }
+
+  .tab-btn.u-unit1.active { background: linear-gradient(135deg, #1d4ed8, #2563eb); border-color: #1e40af; color: #ffffff; box-shadow: 0 6px 16px rgba(37, 99, 235, 0.35); }
+  .tab-btn.u-unit2.active { background: linear-gradient(135deg, #0f766e, #0d9488); border-color: #115e59; color: #ffffff; box-shadow: 0 6px 16px rgba(13, 148, 136, 0.35); }
+  .tab-btn.u-unit3.active { background: linear-gradient(135deg, #b45309, #d97706); border-color: #92400e; color: #ffffff; box-shadow: 0 6px 16px rgba(217, 119, 6, 0.35); }
+  .tab-btn.u-unit4.active { background: linear-gradient(135deg, #15803d, #16a34a); border-color: #166534; color: #ffffff; box-shadow: 0 6px 16px rgba(22, 163, 74, 0.35); }
+  .tab-btn.u-unit5.active { background: linear-gradient(135deg, #6d28d9, #7c3aed); border-color: #5b21b6; color: #ffffff; box-shadow: 0 6px 16px rgba(124, 58, 237, 0.35); }
+  .tab-btn.u-unit6.active { background: linear-gradient(135deg, #be123c, #e11d48); border-color: #9f1239; color: #ffffff; box-shadow: 0 6px 16px rgba(225, 29, 72, 0.35); }
+  .tab-btn.u-expansion.active { background: linear-gradient(135deg, #0e7490, #06b6d4); border-color: #155e75; color: #ffffff; box-shadow: 0 6px 16px rgba(6, 182, 212, 0.35); }
+
+  .search-lang-btn {
+    border: none;
+    background: linear-gradient(135deg, #1e3a8a, #0f766e);
+    color: #ffffff;
+    border-radius: 8px;
+    padding: 5px 9px;
+    font-size: 0.76rem;
+    font-weight: 800;
+    cursor: pointer;
+    margin-right: 4px;
+    transition: transform 0.15s ease, opacity 0.15s ease;
+    white-space: nowrap;
+  }
+
+  .search-lang-btn:hover {
+    opacity: 0.92;
+    transform: translateY(-1px);
+  }
+
+  .search-lang-btn.ar-mode {
+    background: linear-gradient(135deg, #b45309, #d97706);
+  }
+
+  /* Distinct color styling for each control button */
+  #speedBtn {
+    background: linear-gradient(135deg, #f0fdfa, #ccfbf1);
+    border-color: #5eead4;
+    color: #0f766e;
+  }
+  #speedBtn:hover {
+    background: linear-gradient(135deg, #ccfbf1, #99f6e4);
+  }
+  #speedBtn.active-toggle {
+    background: linear-gradient(135deg, #0f766e, #0d9488);
+    border-color: #115e59;
+    color: #ffffff;
+  }
+
+  #hideArBtn {
+    background: linear-gradient(135deg, #fefce8, #fef08a);
+    border-color: #facc15;
+    color: #854d0e;
+  }
+  #hideArBtn:hover {
+    background: linear-gradient(135deg, #fef08a, #fde047);
+  }
+  #hideArBtn.active-toggle {
+    background: linear-gradient(135deg, #ca8a04, #eab308);
+    border-color: #854d0e;
+    color: #ffffff;
+  }
+
+  .check-btn {
+    background: linear-gradient(135deg, #1d4ed8, #2563eb) !important;
+  }
+
+  .reset-btn {
+    background: linear-gradient(135deg, #fff1f2, #ffe4e6) !important;
+    color: #be123c !important;
+    border-color: #fda4af !important;
+  }
+  .reset-btn:hover {
+    background: linear-gradient(135deg, #be123c, #e11d48) !important;
+    color: #ffffff !important;
+    border-color: #9f1239 !important;
+  }
+
+  @media (max-width: 900px) {
+    .hero-inner {
+      grid-template-columns: 1fr;
+      text-align: center;
+    }
+    .hero-copy p {
+      margin: 0 auto;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .hero-copy h1 {
+      font-size: 1.58rem;
+    }
+    .search-box {
+      width: 145px;
+    }
+    .quiz-box {
+      padding: 18px;
+    }
+  }
+
+  /* Accent & Focus Mode Buttons */
+  #accentBtn {
+    background: linear-gradient(135deg, #eff6ff, #dbeafe);
+    border-color: #93c5fd;
+    color: #1e40af;
+  }
+  #accentBtn:hover {
+    background: linear-gradient(135deg, #dbeafe, #bfdbfe);
+  }
+  #accentBtn.uk-mode {
+    background: linear-gradient(135deg, #4f46e5, #6366f1);
+    border-color: #4338ca;
+    color: #ffffff;
+  }
+
+  #focusBtn {
+    background: linear-gradient(135deg, #f5f3ff, #ede9fe);
+    border-color: #c4b5fd;
+    color: #5b21b6;
+  }
+  #focusBtn:hover {
+    background: linear-gradient(135deg, #ede9fe, #ddd6fe);
+  }
+  #focusBtn.active-toggle {
+    background: linear-gradient(135deg, #6d28d9, #7c3aed);
+    border-color: #5b21b6;
+    color: #ffffff;
+  }
+
+  /* Focus Mode Layout */
+  body.focus-mode header.hero,
+  body.focus-mode footer.site-footer,
+  body.focus-mode .unit-stats {
+    display: none;
+  }
+  body.focus-mode .container {
+    max-width: 860px;
+    margin-top: 16px;
+  }
+  body.focus-mode .vocab-grid {
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  }
+
+  /* Flip Flashcard Styling & Active Speaking Glow */
+  .vocab-card {
+    cursor: pointer;
+    position: relative;
+  }
+  .vocab-card.speaking-now,
+  .q-card.speaking-now,
+  tr.speaking-now td,
+  .prep-item.speaking-now {
+    box-shadow: 0 0 0 2.5px #2563eb, 0 10px 24px rgba(37, 99, 235, 0.2) !important;
+    background: #eff6ff !important;
+    transition: all 0.2s ease;
+  }
+
+  .card-flip-hint {
+    font-size: 0.72rem;
+    color: #64748b;
+    font-weight: 700;
+    margin-top: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .vocab-card.flipped {
+    background: linear-gradient(145deg, #0b2447 0%, #114b5f 100%);
+    color: #ffffff;
+    border-color: #38bdf8;
+  }
+  .vocab-card.flipped .word-en {
+    color: #fde047;
+  }
+  .vocab-card.flipped .pos-tag {
+    background: rgba(255, 255, 255, 0.16);
+    color: #e0f2fe;
+  }
+  .vocab-card.flipped .word-ar {
+    color: #5eead4;
+  }
+  .vocab-card.flipped .word-def {
+    color: #f8fafc;
+    font-size: 0.94rem;
+    font-weight: 600;
+    border-top-color: rgba(255, 255, 255, 0.22);
+  }
+  .vocab-card.flipped .card-flip-hint {
+    color: #bae6fd;
+  }
+  .vocab-card.flipped .speak-btn {
+    background: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.35);
+  }
+
+  .mastered-badge {
+    font-size: 0.72rem;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: #dcfce7;
+    color: #15803d;
+    font-weight: 800;
+  }
+
+  /* Automatic Mistakes Review Bank */
+  .mistakes-bank {
+    margin-top: 20px;
+    background: #fffbeb;
+    border: 2px solid #f59e0b;
+    border-radius: 16px;
+    padding: 20px;
+  }
+  .mistakes-bank-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 1.5px solid #fde68a;
+  }
+  .mistakes-bank-header h4 {
+    color: #92400e;
+    font-size: 1.08rem;
+    font-weight: 800;
+  }
+  .retry-mistakes-btn {
+    background: linear-gradient(135deg, #d97706, #f59e0b);
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 10px;
+    font-weight: 800;
+    font-size: 0.85rem;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(217, 119, 6, 0.28);
+  }
+  .retry-mistakes-btn:hover {
+    opacity: 0.94;
+  }
+  .mistake-item {
+    background: #ffffff;
+    border: 1px solid #fcd34d;
+    border-radius: 12px;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+  }
+  .mistake-item:last-child {
+    margin-bottom: 0;
+  }
+  .mistake-q {
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 6px;
+    font-size: 0.95rem;
+  }
+  .mistake-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    font-size: 0.86rem;
+    font-weight: 700;
+  }
+
+
+  .grammar-section {
+    background: var(--card);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--teal-700);
+  }
+  .grammar-intro {
+    background: #f0fdfa;
+    border-left: 4px solid var(--teal-700);
+    border-radius: 10px;
+    padding: 12px 16px;
+    margin-bottom: 18px;
+    font-size: 0.94rem;
+    color: var(--text);
+  }
+  .grammar-intro .ar-rule-note {
+    display: block;
+    font-family: 'Alexandria', sans-serif;
+    font-size: 0.86rem;
+    color: var(--teal-700);
+    font-weight: 700;
+    margin-top: 4px;
+  }
+  .grammar-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 16px;
+  }
+  .grammar-card {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .grammar-card-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .grammar-topic {
+    font-size: 1.04rem;
+    font-weight: 800;
+    color: var(--blue-800);
+  }
+  .grammar-ar {
+    font-family: 'Alexandria', sans-serif;
+    font-size: 0.84rem;
+    font-weight: 700;
+    color: var(--teal-700);
+    margin-top: 2px;
+  }
+  .grammar-formula {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    color: var(--navy-900);
+    font-weight: 700;
+    font-size: 0.88rem;
+    padding: 7px 11px;
+    border-radius: 8px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+  .grammar-exp {
+    font-size: 0.88rem;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+  .grammar-ex-box {
+    background: #ffffff;
+    border: 1px dashed #94a3b8;
+    border-radius: 10px;
+    padding: 10px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .grammar-ex-en {
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: var(--text);
+  }
+  .grammar-ex-ar {
+    font-family: 'Alexandria', sans-serif;
+    font-size: 0.8rem;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+
+
+  .tab-btn.u-unit5 { background: linear-gradient(135deg, #f5f3ff, #ede9fe); border-color: #c4b5fd; color: #5b21b6; }
+  .tab-btn.u-unit6 { background: linear-gradient(135deg, #fff1f2, #ffe4e6); border-color: #fda4af; color: #9f1239; }
+  .tab-btn.u-unit5.active { background: linear-gradient(135deg, #6d28d9, #7c3aed); border-color: #5b21b6; color: #ffffff; box-shadow: 0 6px 16px rgba(124, 58, 237, 0.35); }
+  .tab-btn.u-unit6.active { background: linear-gradient(135deg, #be123c, #e11d48); border-color: #9f1239; color: #ffffff; box-shadow: 0 6px 16px rgba(225, 29, 72, 0.35); }
+
+  /* Real Talk Everyday Conversation Section */
+  .realtalk-section {
+    background: var(--card);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border);
+    border-top: 4px solid #d97706;
+  }
+  .realtalk-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 15px;
+  }
+  .rt-card {
+    background: linear-gradient(180deg, #fffbeb 0%, #ffffff 100%);
+    border: 1px solid #fde68a;
+    border-left: 4px solid #d97706;
+    border-radius: 13px;
+    padding: 15px 17px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 8px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .rt-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(217, 119, 6, 0.12);
+  }
+  .rt-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .rt-phrase {
+    font-size: 1.08rem;
+    font-weight: 800;
+    color: #92400e;
+  }
+  .rt-ar {
+    font-family: 'Alexandria', sans-serif;
+    font-size: 0.94rem;
+    font-weight: 700;
+    color: var(--teal-700);
+    direction: rtl;
+    text-align: right;
+  }
+  .rt-meaning {
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .rt-ex {
+    background: #ffffff;
+    border: 1px dashed #fcd34d;
+    border-radius: 9px;
+    padding: 9px 11px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .rt-ex-en {
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .rt-ex-ar {
+    font-family: 'Alexandria', sans-serif;
+    font-size: 0.8rem;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+  body.hide-arabic .rt-ar,
+  body.hide-arabic .rt-ex-ar {
+    filter: blur(6px);
+    user-select: none;
+  }
+  body.hide-arabic .rt-ar:hover,
+  body.hide-arabic .rt-ex-ar:hover {
+    filter: none;
+  }
+
+</style>
+</head>
+<body>
+<header class="hero">
+<svg aria-hidden="true" class="hero-waves" preserveaspectratio="none" viewbox="0 0 1440 320">
+<path d="M0,192L60,186.7C120,181,240,171,360,181.3C480,192,600,224,720,218.7C840,213,960,171,1080,154.7C1200,139,1320,149,1380,154.7L1440,160L1440,320L1380,320C1320,320,1200,320,1080,320C960,320,840,320,720,320C600,320,480,320,360,320C240,320,120,320,60,320L0,320Z" fill="rgba(56,189,248,0.16)"></path>
+<path d="M0,256L80,240C160,224,320,192,480,197.3C640,203,800,245,960,250.7C1120,256,1280,224,1360,208L1440,192L1440,320L1360,320C1280,320,1120,320,960,320C800,320,640,320,480,320C320,320,160,320,80,320L0,320Z" fill="rgba(20,184,166,0.18)"></path>
+<path d="M-40,90 Q360,10 760,110 T1500,70" fill="none" stroke="rgba(250,204,21,0.22)" stroke-width="2"></path>
+</svg>
+<div class="hero-inner">
+<div class="hero-copy">
+<div class="hero-badge">✦ Egyptian English • First Preparatory • Term 1 ✦</div>
+<h1>Egyptian First Preparatory English — Complete Reference</h1>
+<p>A complete, interactive learning and revision guide for the Egyptian First Preparatory English curriculum. Study vocabulary, accurate Arabic meanings, grammar, language functions, reading strategies, and exam-style practice across Units 1–6. Each unit includes 20 English-only multiple-choice questions with instant feedback.</p>
+<div aria-label="Unit Study Progress" class="hero-progress-wrap">
+<div class="hero-progress-top">
+<span id="heroProgressLabel">📊 Unit Progress: 0% Completed</span>
+<span class="hero-progress-pct" id="heroProgressPct">0%</span>
+</div>
+<div class="hero-progress-track">
+<div class="hero-progress-fill" id="heroProgressFill"></div>
+</div>
+</div>
+</div>
+<div aria-label="Prepared by Mr. Khalil Mohammed" class="signature-card">
+<div class="sig-row-top">
+<span class="star-gold">★</span>
+<span>Prepared by</span>
+</div>
+<div class="sig-name">Mr. Khalil Mohammed</div>
+<div class="sig-star-bottom">★</div>
+</div>
+</div>
+</header>
+<div class="controls-bar">
+<div class="controls-inner">
+<div class="unit-tabs" id="unitTabs"></div>
+<div class="tools-group">
+<div class="search-wrap">
+<button class="search-lang-btn" id="searchLangBtn" onclick="toggleSearchLang()" title="Switch Search &amp; Voice Language: English / عربي" type="button">EN</button>
+<input aria-label="Search vocabulary" class="search-box" id="searchInput" placeholder="Search English word..." type="text"/>
+<button aria-label="Voice Search" class="voice-btn" id="voiceBtn" onclick="startVoiceSearch()" title="Voice Search" type="button">🎤</button>
+</div>
+<span class="voice-status" id="voiceStatus"></span>
+<button class="tool-btn" id="accentBtn" onclick="toggleAccent()" title="Switch Pronunciation Accent (US / UK)" type="button">🇺🇸 US</button>
+<button class="tool-btn" id="speedBtn" onclick="toggleSpeed()" type="button">🐢 Speed: Normal</button>
+<button class="tool-btn" id="hideArBtn" onclick="toggleArabic()" type="button">👁️ Hide Arabic</button>
+<button class="tool-btn" id="focusBtn" onclick="toggleFocusMode()" title="Distraction-Free Study Mode" type="button">🎯 Focus</button>
+</div>
+</div>
+</div>
+
+<main class="container" id="mainContainer"></main>
+<footer class="site-footer">
+  Egyptian First Preparatory English • Units 1–6 • Prepared by • Prepared by <strong>Mr. Khalil Mohammed</strong> • Click any 🔊 button to hear native English pronunciation
+</footer>
+<script>
+const unitsData = [{"id":0,"tab":0,"title":"Unit 1: Life in a Digital World","arTitle":"الحياة في عالم رقمي","vocab":[{"en":"digital","pos":"adj.","ar":"رقمي","def":"Using computer technology or electronic devices."},{"en":"ebook","pos":"n.","ar":"كتاب إلكتروني","def":"A book that can be read on a digital device."},{"en":"laptop","pos":"n.","ar":"حاسوب محمول","def":"A small computer that can be carried easily."},{"en":"tablet","pos":"n.","ar":"جهاز لوحي","def":"A flat portable computer with a touch screen."},{"en":"download","pos":"v./n.","ar":"ينزّل / تحميل","def":"To copy information from the internet to a device."},{"en":"night mode","pos":"n.","ar":"الوضع الليلي","def":"A screen setting that is easier to use in low light."},{"en":"smartboard","pos":"n.","ar":"سبورة ذكية","def":"An interactive digital board used in a classroom."},{"en":"website","pos":"n.","ar":"موقع إلكتروني","def":"A group of related pages on the internet."},{"en":"online","pos":"adj./adv.","ar":"متصل بالإنترنت","def":"Connected to or using the internet."},{"en":"email","pos":"n.","ar":"بريد إلكتروني","def":"A message sent electronically."},{"en":"search","pos":"v./n.","ar":"يبحث / بحث","def":"To look for information."},{"en":"computer","pos":"n.","ar":"حاسوب","def":"An electronic machine that stores and processes information."},{"en":"screen","pos":"n.","ar":"شاشة","def":"The part of a device that displays images and text."},{"en":"social media","pos":"n.","ar":"وسائل التواصل الاجتماعي","def":"Websites and apps used to communicate and share content."},{"en":"screen time","pos":"n.","ar":"وقت استخدام الشاشة","def":"The time spent using phones, computers, or other screens."},{"en":"headphones","pos":"n.","ar":"سماعات رأس","def":"A pair of devices worn over or in the ears to listen."},{"en":"webcam","pos":"n.","ar":"كاميرا ويب","def":"A camera used with a computer for video calls."},{"en":"keyboard","pos":"n.","ar":"لوحة مفاتيح","def":"A set of keys used to type."},{"en":"mouse","pos":"n.","ar":"فأرة الحاسوب","def":"A device used to move a pointer and click."},{"en":"speaker","pos":"n.","ar":"مكبر صوت","def":"A device that produces sound."},{"en":"microphone","pos":"n.","ar":"ميكروفون","def":"A device used to record or transmit sound."},{"en":"printer","pos":"n.","ar":"طابعة","def":"A machine that puts text or pictures on paper."},{"en":"routine","pos":"n.","ar":"روتين / روتين يومي","def":"The usual things someone does regularly."},{"en":"frequency","pos":"n.","ar":"تكرار","def":"How often something happens."},{"en":"responsible","pos":"adj.","ar":"مسؤول","def":"Making sensible choices and accepting duties."},{"en":"protect","pos":"v.","ar":"يحمي","def":"To keep someone or something safe."},{"en":"personal information","pos":"n.","ar":"معلومات شخصية","def":"Private details about a person."},{"en":"browser","ar":"متصفح الإنترنت","pos":"n.","def":"A program used to open and view websites."},{"en":"webpage","ar":"صفحة ويب","pos":"n.","def":"A single page that is part of a website."},{"en":"internet connection","ar":"اتصال بالإنترنت","pos":"n.","def":"A link that lets a device access the internet."},{"en":"Wi-Fi","ar":"اتصال واي فاي","pos":"n.","def":"A wireless way to connect devices to the internet."},{"en":"password","ar":"كلمة مرور","pos":"n.","def":"A secret word or set of characters used to access an account."},{"en":"username","ar":"اسم المستخدم","pos":"n.","def":"A name used to identify someone on a digital service."},{"en":"account","ar":"حساب إلكتروني","pos":"n.","def":"A personal profile used to access an online service."},{"en":"log in","ar":"يسجل الدخول","pos":"phr.v.","def":"To enter a website or app using account details."},{"en":"log out","ar":"يسجل الخروج","pos":"phr.v.","def":"To leave an online account safely."},{"en":"upload","ar":"يرفع ملفًا","pos":"v.","def":"To send a file from a device to an online service."},{"en":"attachment","ar":"مرفق إلكتروني","pos":"n.","def":"A file sent with an email or message."},{"en":"message","ar":"رسالة","pos":"n.","def":"Information sent to another person."},{"en":"text message","ar":"رسالة نصية","pos":"n.","def":"A short written message sent by phone."},{"en":"video call","ar":"مكالمة مرئية","pos":"n.","def":"A call in which people can see one another."},{"en":"notification","ar":"إشعار","pos":"n.","def":"A short alert from an app or device."},{"en":"application","ar":"تطبيق","pos":"n.","def":"A program designed for a particular task."},{"en":"app","ar":"تطبيق","pos":"n.","def":"A short form of application."},{"en":"digital footprint","ar":"بصمة رقمية","pos":"n.","def":"The information a person leaves behind when using the internet."},{"en":"cyberbullying","ar":"تنمر إلكتروني","pos":"n.","def":"Using digital communication to hurt or threaten someone."},{"en":"privacy","ar":"خصوصية","pos":"n.","def":"The right to keep personal information protected."},{"en":"secure","ar":"آمن","pos":"adj.","def":"Protected from danger or unauthorized access."},{"en":"unsafe","ar":"غير آمن","pos":"adj.","def":"Not protected from danger or harm."},{"en":"reliable source","ar":"مصدر موثوق","pos":"n.","def":"A source that provides information you can trust."},{"en":"fact","ar":"حقيقة","pos":"n.","def":"Something that is known to be true."},{"en":"opinion","ar":"رأي","pos":"n.","def":"A personal belief or view."},{"en":"device settings","ar":"إعدادات الجهاز","pos":"n.","def":"Controls used to change how a device works."},{"en":"brightness","ar":"سطوع الشاشة","pos":"n.","def":"How much light a screen produces."},{"en":"volume","ar":"مستوى الصوت","pos":"n.","def":"How loud or quiet a sound is."},{"en":"battery","ar":"بطارية","pos":"n.","def":"The part that provides power to a portable device."},{"en":"charge","ar":"يشحن","pos":"v.","def":"To fill a battery with electrical power."},{"en":"plug in","ar":"يوصل بالكهرباء","pos":"phr.v.","def":"To connect a device to an electrical supply."},{"en":"unplug","ar":"يفصل الكهرباء","pos":"v.","def":"To disconnect a device from its power supply."},{"en":"take a break","ar":"يأخذ استراحة","pos":"phr.","def":"To stop an activity for a short time to rest."},{"en":"balanced use","ar":"استخدام متوازن","pos":"n.","def":"Using technology in a healthy and sensible way."},{"en":"data","ar":"بيانات","pos":"n.","def":"Facts or information stored or used by a computer."},{"en":"search engine","ar":"محرك بحث","pos":"n.","def":"A website or program that helps users find information online."},{"en":"digital device","ar":"جهاز رقمي","pos":"n.","def":"An electronic tool that processes or displays information."}],"synAnt":[{"word":"responsible","syn":"reliable","ant":"careless","ar":"مسؤول","synAr":"يمكن الاعتماد عليه","antAr":"مهمل"},{"word":"protect","syn":"keep safe","ant":"endanger","ar":"يحمي","synAr":"يحافظ على السلامة","antAr":"يعرّض للخطر"},{"word":"useful","syn":"helpful","ant":"useless","ar":"مفيد","synAr":"نافع","antAr":"عديم الفائدة"},{"word":"online","syn":"connected","ant":"offline","ar":"متصل بالإنترنت","synAr":"متصل","antAr":"غير متصل"}],"derivatives":[{"verb":"communicate","noun":"communication","adj":"communicative","vAr":"يتواصل","nAr":"تواصل","aAr":"تواصلي"},{"verb":"protect","noun":"protection","adj":"protective","vAr":"يحمي","nAr":"حماية","aAr":"وقائي"},{"verb":"inform","noun":"information","adj":"informative","vAr":"يُعلم","nAr":"معلومات","aAr":"إعلامي / غني بالمعلومات"}],"prepositions":[{"en":"on","ar":"على / عبر","example":"I read news on a website.","note":"تستخدم مع المنصات والأجهزة في تعبيرات شائعة."},{"en":"for","ar":"من أجل / لمدة","example":"I use my laptop for homework.","note":"توضح الغرض."},{"en":"at","ar":"في / عند","example":"I use my tablet at school.","note":"تحدد مكانًا أو وقتًا."},{"en":"with","ar":"باستخدام / مع","example":"I write with a keyboard.","note":"توضح الأداة أو المصاحبة."}],"grammar":{"summary":"Present simple for habits and facts; adverbs of frequency; parts of speech.","arSummary":"المضارع البسيط للعادات والحقائق، وظروف التكرار، وأقسام الكلام.","rules":[{"topic":"Present Simple: affirmative","ar":"المضارع البسيط في الإثبات","formula":"I/You/We/They + base verb | He/She/It + verb-s/es","note":"نستخدم المضارع البسيط للعادات والروتين والحقائق. نضيف s أو es مع he / she / it.","example":"I use a laptop. She downloads ebooks.","exAr":"أستخدم حاسوبًا محمولًا. هي تنزّل كتبًا إلكترونية."},{"topic":"Negative and questions","ar":"النفي والسؤال","formula":"do not / don’t + base verb | does not / doesn’t + base verb | Do/Does + subject + base verb?","note":"بعد does أو doesn’t يعود الفعل إلى صورته الأساسية دون s.","example":"He doesn’t play online games. Do you use a tablet?","exAr":"هو لا يلعب ألعابًا عبر الإنترنت. هل تستخدم جهازًا لوحيًا؟"},{"topic":"Adverbs of frequency","ar":"ظروف التكرار","formula":"always – usually – often – sometimes – rarely – never","note":"تأتي غالبًا قبل الفعل الرئيسي، وبعد فعل be.","example":"I usually check my email. She is always careful.","exAr":"عادةً أتحقق من بريدي. هي حذرة دائمًا."},{"topic":"Parts of speech","ar":"أقسام الكلام","formula":"Noun = names | Verb = action/state | Adjective = describes a noun","note":"يحدد موقع الكلمة في الجملة وظيفتها؛ وقد تتغير وظيفة الكلمة حسب السياق.","example":"The computer (noun) works (verb) well. It is useful (adjective).","exAr":"يعمل الحاسوب جيدًا. إنه مفيد."}]},"realTalk":[{"en":"How often do you use your tablet?","ar":"كم مرة تستخدم جهازك اللوحي؟","meaning":"Asking about how frequently someone uses a device.","example":"How often do you use your tablet? — Every day.","exAr":"كم مرة تستخدم جهازك اللوحي؟ — كل يوم."},{"en":"I use it to do my homework.","ar":"أستخدمه لأداء واجبي.","meaning":"Explaining the purpose of using a device.","example":"I use my laptop to do my homework.","exAr":"أستخدم حاسوبي المحمول لأداء واجبي."}],"quiz":[{"q":"Which device is used to type letters and numbers?","opts":["keyboard","speaker","printer","webcam"],"ans":0,"skill":"Vocabulary","explanation":"A keyboard is used for typing."},{"q":"Mariam wants to print her project. Which device does she need?","opts":["mouse","printer","microphone","headphones"],"ans":1,"skill":"Vocabulary in context","explanation":"A printer produces a paper copy."},{"q":"A webcam is mainly used to ___.","opts":["listen to music","type a report","make video calls","print photos"],"ans":2,"skill":"Vocabulary in context","explanation":"A webcam captures video for calls."},{"q":"The word “online” means ___.","opts":["turned off","made of paper","very expensive","connected to the internet"],"ans":3,"skill":"Vocabulary","explanation":"Online means connected to the internet."},{"q":"What is screen time?","opts":["Time spent using digital screens","The size of a screen","Time spent sleeping","The time a computer starts"],"ans":0,"skill":"Vocabulary","explanation":"Screen time is the time spent using screens."},{"q":"Choose the correct sentence.","opts":["He use a tablet every day.","He uses a tablet every day.","He using a tablet every day.","He is use a tablet every day."],"ans":1,"skill":"Present simple","explanation":"He takes the -s form in the present simple."},{"q":"My sister ___ her emails every morning.","opts":["check","checking","checks","is check"],"ans":2,"skill":"Present simple","explanation":"A singular third-person subject takes checks."},{"q":"We ___ play games during lessons.","opts":["doesn’t","isn’t","aren’t","don’t"],"ans":3,"skill":"Present simple negative","explanation":"Use do not with we."},{"q":"___ your parents use social media?","opts":["Do","Does","Are","Is"],"ans":0,"skill":"Present simple questions","explanation":"Use do with your parents."},{"q":"Choose the correct frequency order from most often to least often.","opts":["never, sometimes, often, always","always, usually, sometimes, never","sometimes, never, always, usually","usually, never, always, often"],"ans":1,"skill":"Adverbs of frequency","explanation":"Always is most frequent; never is least frequent."},{"q":"She is ___ late for school; she arrives on time every day.","opts":["always","usually","never","often"],"ans":2,"skill":"Adverbs of frequency","explanation":"Never means not at any time."},{"q":"Where does an adverb of frequency usually go with a main verb?","opts":["After the main verb","At the end only","Before the subject","Before the main verb"],"ans":3,"skill":"Adverbs of frequency","explanation":"Frequency adverbs usually come before main verbs."},{"q":"Choose the correct question.","opts":["How often do you use a laptop?","How often you use a laptop?","How often does you use a laptop?","How often are you use a laptop?"],"ans":0,"skill":"Question formation","explanation":"Use How often + do + subject + base verb."},{"q":"Which word is a noun?","opts":["quickly","download","digital","carefully"],"ans":1,"skill":"Parts of speech","explanation":"Download can function as a noun in this context."},{"q":"In “a digital device”, the word digital is a/an ___.","opts":["noun","verb","adjective","adverb"],"ans":2,"skill":"Parts of speech","explanation":"Digital describes the noun device."},{"q":"Choose the best meaning of “download”.","opts":["To send a device for repair","To delete every file","To turn a screen off","To copy a file from the internet to a device"],"ans":3,"skill":"Vocabulary","explanation":"Download means transferring data to your device."},{"q":"Which action shows responsible digital behavior?","opts":["Taking breaks and protecting private details","Sharing your password","Posting your address publicly","Accepting every online request"],"ans":0,"skill":"Digital safety","explanation":"Responsible use includes privacy and balanced screen time."},{"q":"“I usually read ebooks before bed.” The adverb usually tells us ___.","opts":["where","how often","who","why"],"ans":1,"skill":"Reading comprehension","explanation":"Usually expresses frequency."},{"q":"Choose the correct email subject for a message about devices.","opts":["Goodbye forever","A Football Match","My Digital Devices","My Favorite Lunch"],"ans":2,"skill":"Writing skills","explanation":"A subject should clearly state the email topic."},{"q":"Which sentence uses the present simple to describe a routine?","opts":["I am watching a video now.","I watched a video yesterday.","I will watch a video tomorrow.","I watch educational videos after school."],"ans":3,"skill":"Grammar in context","explanation":"The present simple describes habits and routines."}]},{"id":1,"tab":1,"title":"Unit 2: Learning to Learn","arTitle":"التعلم من أجل التعلم","vocab":[{"en":"visual","pos":"adj.","ar":"بصري","def":"Related to seeing or using pictures."},{"en":"auditory","pos":"adj.","ar":"سمعي","def":"Related to hearing and listening."},{"en":"kinesthetic","pos":"adj.","ar":"حركي / يعتمد على الحركة","def":"Related to movement and hands-on activities."},{"en":"explanation","pos":"n.","ar":"شرح / تفسير","def":"A statement that makes something clear."},{"en":"experiment","pos":"n.","ar":"تجربة","def":"A test done to discover or prove something."},{"en":"mind map","pos":"n.","ar":"خريطة ذهنية","def":"A diagram that organizes ideas around a central topic."},{"en":"benefit","pos":"n.","ar":"فائدة","def":"A helpful or good result."},{"en":"communicate","pos":"v.","ar":"يتواصل","def":"To share information, ideas, or feelings."},{"en":"leadership","pos":"n.","ar":"قيادة","def":"The ability to guide or lead people."},{"en":"experience","pos":"n.","ar":"خبرة / تجربة","def":"Knowledge or skill gained by doing something."},{"en":"learning style","pos":"n.","ar":"أسلوب تعلم","def":"A way in which a person prefers to learn."},{"en":"strategy","pos":"n.","ar":"استراتيجية / أسلوب","def":"A plan used to achieve a goal."},{"en":"challenge","pos":"n.","ar":"تحدٍّ","def":"Something difficult that needs effort."},{"en":"improve","pos":"v.","ar":"يحسّن / يتطور","def":"To make or become better."},{"en":"practice","pos":"v./n.","ar":"يتدرب / ممارسة","def":"To do something repeatedly to develop a skill."},{"en":"organize","pos":"v.","ar":"ينظم","def":"To arrange things in a clear order."},{"en":"mistake","pos":"n.","ar":"خطأ","def":"Something that is not correct."},{"en":"creative","pos":"adj.","ar":"مبدع","def":"Using imagination to produce new ideas."},{"en":"concentrate","pos":"v.","ar":"يركز","def":"To give all your attention to something."},{"en":"spidergram","pos":"n.","ar":"مخطط عنكبوتي","def":"A diagram with a central idea and connected branches."},{"en":"app","pos":"n.","ar":"تطبيق","def":"A software program used on a phone or computer."},{"en":"study tools","pos":"n.","ar":"أدوات الدراسة","def":"Materials or resources that help people study."},{"en":"independent","pos":"adj.","ar":"مستقل","def":"Able to do things without help."},{"en":"motivation","pos":"n.","ar":"دافع / تحفيز","def":"A reason or desire to do something."},{"en":"idea","ar":"فكرة","pos":"n.","def":"A thought or suggestion."},{"en":"pronunciation","ar":"نطق","pos":"n.","def":"The way a word is spoken."},{"en":"record","ar":"يسجل","pos":"v.","def":"To save sound or images so they can be played later."},{"en":"communication","ar":"تواصل","pos":"n.","def":"The act of sharing information with others."},{"en":"creatively","ar":"بشكل إبداعي","pos":"adv.","def":"In an imaginative or original way."},{"en":"distraction","ar":"مشتت / مصدر تشتيت","pos":"n.","def":"Something that takes your attention away."},{"en":"solution","ar":"حل","pos":"n.","def":"An answer to a problem."},{"en":"team","ar":"فريق","pos":"n.","def":"A group of people working together."},{"en":"individual","ar":"فرد / فردي","pos":"n./adj.","def":"One person; separate from a group."},{"en":"diagram","ar":"مخطط","pos":"n.","def":"A drawing that explains information."},{"en":"visual learner","ar":"متعلم بصري","pos":"n.","def":"A learner who understands information well through pictures and diagrams."},{"en":"auditory learner","ar":"متعلم سمعي","pos":"n.","def":"A learner who learns well by listening."},{"en":"kinesthetic learner","ar":"متعلم حركي","pos":"n.","def":"A learner who learns well through movement and hands-on activities."},{"en":"study habit","ar":"عادة دراسية","pos":"n.","def":"A regular action that helps someone learn."},{"en":"study plan","ar":"خطة مذاكرة","pos":"n.","def":"A plan for when and how to study."},{"en":"learning goal","ar":"هدف تعليمي","pos":"n.","def":"Something a learner wants to achieve."},{"en":"target","ar":"هدف","pos":"n.","def":"A result someone aims to reach."},{"en":"progress","ar":"تقدم","pos":"n.","def":"Improvement or movement toward a goal."},{"en":"revision","ar":"مراجعة","pos":"n.","def":"The process of studying information again."},{"en":"review","ar":"يراجع / مراجعة","pos":"v./n.","def":"To study or examine something again."},{"en":"memorize","ar":"يحفظ","pos":"v.","def":"To learn information so that you can remember it."},{"en":"memory","ar":"ذاكرة","pos":"n.","def":"The ability to keep and remember information."},{"en":"remember","ar":"يتذكر","pos":"v.","def":"To bring information back into your mind."},{"en":"forget","ar":"ينسى","pos":"v.","def":"To fail to remember something."},{"en":"concentration","ar":"تركيز","pos":"n.","def":"The ability to give attention to one activity."},{"en":"attention","ar":"انتباه","pos":"n.","def":"The act of carefully listening to or watching something."},{"en":"focused","ar":"مركز","pos":"adj.","def":"Giving full attention to a task."},{"en":"organization","ar":"تنظيم","pos":"n.","def":"The act of arranging information or activities."},{"en":"organizer","ar":"منظم","pos":"n.","def":"A person or tool that helps arrange tasks or information."},{"en":"chart","ar":"مخطط","pos":"n.","def":"A visual way of presenting information."},{"en":"notes","ar":"ملاحظات","pos":"n.","def":"Short written points that help you remember information."},{"en":"highlight","ar":"يبرز / يحدد","pos":"v.","def":"To mark important information so it is easy to notice."},{"en":"practise","ar":"يتدرب","pos":"v.","def":"To do an activity repeatedly to improve a skill."},{"en":"improvement","ar":"تحسن","pos":"n.","def":"A change that makes something better."},{"en":"independent learning","ar":"التعلم المستقل","pos":"n.","def":"Learning by taking responsibility for your own study."},{"en":"ask for help","ar":"يطلب المساعدة","pos":"phr.","def":"To request support when something is difficult."},{"en":"learning challenge","ar":"تحدٍ تعليمي","pos":"n.","def":"Something difficult that a learner needs to understand or do."},{"en":"learning tool","ar":"أداة تعلم","pos":"n.","def":"Something used to make learning easier or more effective."},{"en":"step-by-step","ar":"خطوة بخطوة","pos":"adv.","def":"In a series of clear stages."},{"en":"self-awareness","ar":"الوعي بالذات","pos":"n.","def":"Understanding your own feelings, strengths, and needs."},{"en":"learning environment","ar":"بيئة التعلم","pos":"n.","def":"The place and conditions in which learning happens."},{"en":"study technique","ar":"أسلوب مذاكرة","pos":"n.","def":"A method used to make studying more effective."},{"en":"learning material","ar":"مادة تعليمية","pos":"n.","def":"Information or resources used for learning."},{"en":"solve a puzzle","ar":"يحل لغزًا","pos":"phr.","def":"To find the answer to a challenging question or game."}],"synAnt":[{"word":"improve","syn":"develop","ant":"worsen","ar":"يحسن","synAr":"يطور","antAr":"يسوء"},{"word":"creative","syn":"imaginative","ant":"unoriginal","ar":"مبدع","synAr":"واسع الخيال","antAr":"تقليدي"},{"word":"independent","syn":"self-reliant","ant":"dependent","ar":"مستقل","synAr":"يعتمد على نفسه","antAr":"معتمد على غيره"}],"derivatives":[{"verb":"learn","noun":"learner / learning","adj":"learned","vAr":"يتعلم","nAr":"متعلم / تعلم","aAr":"متعلم / واسع المعرفة"},{"verb":"explain","noun":"explanation","adj":"explanatory","vAr":"يشرح","nAr":"شرح","aAr":"تفسيري"},{"verb":"create","noun":"creation / creativity","adj":"creative","vAr":"يبتكر","nAr":"ابتكار / إبداع","aAr":"مبدع"}],"prepositions":[{"en":"by","ar":"عن طريق","example":"I learn by listening.","note":"توضح الطريقة أو الوسيلة."},{"en":"with","ar":"باستخدام / مع","example":"I study with a mind map.","note":"توضح الأداة أو المصاحبة."},{"en":"at","ar":"في","example":"I am good at learning languages.","note":"تأتي في تعبيرات مثل good at."}],"grammar":{"summary":"present continuous and can/can’t for ability","arSummary":"المضارع المستمر، و can / can’t للتعبير عن القدرة","rules":[{"topic":"Present Continuous","ar":"المضارع المستمر","formula":"am/is/are + verb-ing","note":"يصف فعلًا يحدث الآن أو في الفترة الحالية. نستخدم am مع I، وis مع المفرد، وare مع الجمع.","example":"I am practicing English now. They are doing an experiment.","exAr":"أنا أتدرب على الإنجليزية الآن. هم يجرون تجربة."},{"topic":"Negative and questions","ar":"النفي والسؤال","formula":"am not / isn’t / aren’t + verb-ing | Am/Is/Are + subject + verb-ing?","note":"نضع not بعد فعل be للنفي، ونقدم فعل be في السؤال.","example":"She isn’t listening. Are you studying?","exAr":"هي لا تستمع. هل تذاكر؟"},{"topic":"Can / Can’t","ar":"القدرة","formula":"can / can’t + base verb","note":"يأتي بعد can الفعل في المصدر دون to، ولا تتغير can مع الفاعل.","example":"I can make a mind map. He can’t concentrate in noise.","exAr":"أستطيع إعداد خريطة ذهنية. لا يستطيع التركيز وسط الضوضاء."}]},"realTalk":[{"en":"What learning style suits you best?","ar":"أي أسلوب تعلم يناسبك أكثر؟","meaning":"Asking someone about their preferred way of learning.","example":"What learning style suits you best? — I learn best by seeing information.","exAr":"أي أسلوب تعلم يناسبك أكثر؟ — أتعلم بشكل أفضل من خلال رؤية المعلومات."},{"en":"I learn best by ...","ar":"أتعلم بشكل أفضل عن طريق ...","meaning":"Explaining a personal learning preference.","example":"I learn best by listening to explanations.","exAr":"أتعلم بشكل أفضل من خلال الاستماع إلى الشرح."}],"quiz":[{"q":"A learner who remembers information by listening is ___.","opts":["auditory","visual","kinesthetic","digital"],"ans":0,"skill":"Vocabulary","explanation":"Auditory relates to hearing."},{"q":"Which tool organizes ideas around one central topic?","opts":["printer","mind map","keyboard","calendar"],"ans":1,"skill":"Vocabulary","explanation":"A mind map connects related ideas."},{"q":"Students learn by doing experiments and building models. They are likely ___.","opts":["auditory learners","visual learners","kinesthetic learners","online learners"],"ans":2,"skill":"Vocabulary in context","explanation":"Kinesthetic learning involves movement and hands-on tasks."},{"q":"Listen! The students ___ an experiment.","opts":["do","does","is doing","are doing"],"ans":3,"skill":"Present continuous","explanation":"The action is happening now."},{"q":"Mona ___ a new learning app at the moment.","opts":["is trying","tries","try","are trying"],"ans":0,"skill":"Present continuous","explanation":"Mona is singular; use is + verb-ing."},{"q":"We ___ watching a video now.","opts":["am not","aren’t","is not","doesn’t"],"ans":1,"skill":"Present continuous negative","explanation":"Use aren’t with we."},{"q":"___ Ali studying for the test now?","opts":["Do","Are","Is","Does"],"ans":2,"skill":"Present continuous questions","explanation":"Use is with Ali."},{"q":"Choose the correct sentence.","opts":["She can to draw well.","She cans draw well.","She can draws well.","She can draw well."],"ans":3,"skill":"Can for ability","explanation":"Can is followed by the base verb."},{"q":"My brother ___ speak three languages.","opts":["can","cans","is can","can to"],"ans":0,"skill":"Can for ability","explanation":"Can has the same form with all subjects."},{"q":"Which word means “to make better”?","opts":["organize","improve","repeat","communicate"],"ans":1,"skill":"Vocabulary","explanation":"Improve means make better."},{"q":"A “benefit” is ___.","opts":["a serious mistake","a difficult question","a helpful result","a learning style"],"ans":2,"skill":"Vocabulary","explanation":"A benefit is an advantage or good result."},{"q":"Choose the correct form: “They ___ English right now.”","opts":["practice","practices","is practicing","are practicing"],"ans":3,"skill":"Present continuous","explanation":"They takes are + verb-ing."},{"q":"Which sentence describes a general ability?","opts":["I can solve puzzles.","I am writing now.","I solved it yesterday.","I will solve it tomorrow."],"ans":0,"skill":"Grammar in context","explanation":"Can expresses ability."},{"q":"A spidergram is useful because it helps learners ___.","opts":["forget details","organize ideas","avoid reading","stop communicating"],"ans":1,"skill":"Study skills","explanation":"A spidergram organizes a central idea and details."},{"q":"Which is the correct negative?","opts":["He can’t to swim.","He doesn’t can swim.","He can’t swim.","He not can swim."],"ans":2,"skill":"Can negative","explanation":"Can’t is followed by the base verb."},{"q":"The teacher is explaining the task. What is happening?","opts":["A completed past action","A daily habit","A future prediction","An action happening now"],"ans":3,"skill":"Present continuous use","explanation":"The present continuous describes an action in progress."},{"q":"Which word is an adjective?","opts":["creative","creatively","creativity","create"],"ans":0,"skill":"Word forms","explanation":"Creative describes a person or idea."},{"q":"“I am practicing vocabulary.” The verb phrase is in the ___.","opts":["past simple","present continuous","present simple","future with going to"],"ans":1,"skill":"Grammar recognition","explanation":"Am + practicing forms the present continuous."},{"q":"Which action shows independent learning?","opts":["Waiting for every answer","Copying without understanding","Trying a strategy before asking for help","Avoiding practice"],"ans":2,"skill":"Critical thinking","explanation":"Independent learners take initiative."},{"q":"Choose the best advice for a learner who cannot concentrate.","opts":["Make more noise.","Stop learning forever.","Use several screens at once.","Take a short break and organize the study space."],"ans":3,"skill":"Applying learning strategies","explanation":"A calm, organized space can support concentration."}]},{"id":2,"tab":2,"title":"Unit 3: Role Models","arTitle":"القدوة والنماذج الملهمة","vocab":[{"en":"hero","pos":"n.","ar":"بطل","def":"A person admired for courage or great actions."},{"en":"inspire","pos":"v.","ar":"يلهم","def":"To encourage someone to do or achieve something."},{"en":"brave","pos":"adj.","ar":"شجاع","def":"Showing courage in a difficult situation."},{"en":"kind","pos":"adj.","ar":"طيب / عطوف","def":"Caring about other people."},{"en":"determined","pos":"adj.","ar":"مصمم","def":"Having a strong decision to do something."},{"en":"caring","pos":"adj.","ar":"مهتم بالآخرين / عطوف","def":"Kind and concerned about others."},{"en":"role model","pos":"n.","ar":"قدوة","def":"A person whose behavior others admire and want to copy."},{"en":"community","pos":"n.","ar":"مجتمع","def":"People living in the same area or sharing interests."},{"en":"achievement","pos":"n.","ar":"إنجاز","def":"Something successfully done through effort."},{"en":"geographer","pos":"n.","ar":"جغرافي","def":"A person who studies places, people, and the earth."},{"en":"combined","pos":"adj.","ar":"مُدمج / مشترك","def":"Joined or brought together."},{"en":"award","pos":"n.","ar":"جائزة","def":"A prize given for achievement."},{"en":"powerful","pos":"adj.","ar":"قوي / مؤثر","def":"Having great strength or influence."},{"en":"honesty","pos":"n.","ar":"الصدق / الأمانة","def":"The quality of telling the truth."},{"en":"respect","pos":"v./n.","ar":"يحترم / احترام","def":"To admire someone and treat them politely."},{"en":"admire","pos":"v.","ar":"يعجب بـ / يقدر","def":"To respect someone because of their qualities."},{"en":"determination","pos":"n.","ar":"إصرار","def":"The quality of continuing despite difficulties."},{"en":"leader","pos":"n.","ar":"قائد","def":"A person who guides a group."},{"en":"support","pos":"v./n.","ar":"يدعم / دعم","def":"To help someone or give encouragement."},{"en":"national","pos":"adj.","ar":"وطني","def":"Related to a country."},{"en":"international","pos":"adj.","ar":"دولي","def":"Involving more than one country."},{"en":"medal","pos":"n.","ar":"ميدالية","def":"A metal award for an achievement."},{"en":"give up","pos":"phr.v.","ar":"يستسلم","def":"To stop trying."},{"en":"dedication","ar":"تفانٍ / إخلاص","pos":"n.","def":"The hard work and care given to a task."},{"en":"overcome","ar":"يتغلب على","pos":"v.","def":"To succeed in dealing with a problem or difficulty."},{"en":"challenge","ar":"تحدٍ","pos":"n.","def":"Something difficult that tests your ability."},{"en":"research","ar":"بحث","pos":"n./v.","def":"Careful study to discover information."},{"en":"scientist","ar":"عالِم","pos":"n.","def":"A person who studies or works in science."},{"en":"physics","ar":"الفيزياء","pos":"n.","def":"The scientific study of matter, energy, and forces."},{"en":"peace","ar":"سلام","pos":"n.","def":"A situation without war or violence."},{"en":"knowledge","ar":"معرفة","pos":"n.","def":"Information and understanding gained through learning."},{"en":"cancer","ar":"السرطان","pos":"n.","def":"A serious disease in which cells grow abnormally."},{"en":"treatment","ar":"علاج","pos":"n.","def":"Medical care given to a person with an illness."},{"en":"healthier","ar":"أكثر صحة","pos":"adj.","def":"In better health."},{"en":"inspiration","ar":"إلهام","pos":"n.","def":"A person or idea that encourages someone to act or achieve."},{"en":"inspiring","ar":"ملهم","pos":"adj.","def":"Making people feel encouraged to do something positive."},{"en":"perseverance","ar":"مثابرة","pos":"n.","def":"Continued effort despite difficulties."},{"en":"hard-working","ar":"مجتهد","pos":"adj.","def":"Putting a lot of effort into work."},{"en":"talented","ar":"موهوب","pos":"adj.","def":"Having a natural ability to do something well."},{"en":"gifted","ar":"موهوب","pos":"adj.","def":"Having an unusual natural ability."},{"en":"courage","ar":"شجاعة","pos":"n.","def":"The ability to face fear or difficulty."},{"en":"courageous","ar":"شجاع","pos":"adj.","def":"Showing courage when facing difficulty."},{"en":"generous","ar":"كريم","pos":"adj.","def":"Willing to give or share with others."},{"en":"generosity","ar":"كرم","pos":"n.","def":"The quality of being willing to give or share."},{"en":"honest","ar":"صادق","pos":"adj.","def":"Always telling the truth."},{"en":"patient","ar":"صبور","pos":"adj.","def":"Able to wait or deal with difficulties calmly."},{"en":"patience","ar":"صبر","pos":"n.","def":"The ability to wait calmly."},{"en":"creative","ar":"مبدع","pos":"adj.","def":"Able to produce original ideas or things."},{"en":"curious","ar":"فضولي / محب للاستطلاع","pos":"adj.","def":"Eager to learn or know more."},{"en":"curiosity","ar":"حب الاستطلاع","pos":"n.","def":"A strong desire to learn or know something."},{"en":"discover","ar":"يكتشف","pos":"v.","def":"To find something for the first time."},{"en":"discovery","ar":"اكتشاف","pos":"n.","def":"Something found or learned for the first time."},{"en":"invent","ar":"يخترع","pos":"v.","def":"To create something that did not exist before."},{"en":"invention","ar":"اختراع","pos":"n.","def":"A new device, method, or idea that someone has created."},{"en":"inventor","ar":"مخترع","pos":"n.","def":"A person who creates a new device or method."},{"en":"biography","ar":"سيرة ذاتية للغير","pos":"n.","def":"The story of another person’s life."},{"en":"champion","ar":"بطل","pos":"n.","def":"A person or team that wins a competition."},{"en":"leadership quality","ar":"صفة قيادية","pos":"n.","def":"A personal quality that helps someone guide others."},{"en":"famous","ar":"مشهور","pos":"adj.","def":"Known by many people."},{"en":"historical","ar":"تاريخي","pos":"adj.","def":"Connected with events or people from the past."},{"en":"bravery","ar":"بسالة","pos":"n.","def":"The quality of facing danger or difficulty bravely."},{"en":"role","ar":"دور","pos":"n.","def":"The part someone plays in a situation or activity."},{"en":"supporter","ar":"مساند","pos":"n.","def":"A person who gives help or encouragement."},{"en":"set an example","ar":"يكون قدوة","pos":"phr.","def":"To behave in a way that others can follow."}],"synAnt":[{"word":"brave","syn":"courageous","ant":"afraid","ar":"شجاع","synAr":"جريء","antAr":"خائف"},{"word":"kind","syn":"caring","ant":"unkind","ar":"طيب","synAr":"عطوف","antAr":"قاسٍ"},{"word":"admire","syn":"respect","ant":"dislike","ar":"يعجب بـ","synAr":"يقدر","antAr":"لا يحب"}],"derivatives":[{"verb":"inspire","noun":"inspiration","adj":"inspiring / inspired","vAr":"يلهم","nAr":"إلهام","aAr":"ملهم / مُلهَم"},{"verb":"admire","noun":"admiration","adj":"admirable","vAr":"يعجب بـ","nAr":"إعجاب","aAr":"جدير بالإعجاب"},{"verb":"determine","noun":"determination","adj":"determined","vAr":"يحدد / يعزم","nAr":"إصرار","aAr":"مصمم"}],"prepositions":[{"en":"for","ar":"من أجل","example":"She works hard for her community.","note":"توضح الهدف أو المستفيد."},{"en":"with","ar":"مع","example":"He worked with his team.","note":"توضح المصاحبة."},{"en":"in","ar":"في","example":"She won medals in competitions.","note":"تستخدم مع مجال أو نشاط."}],"grammar":{"summary":"Past simple: regular and irregular verbs; past forms of be; questions and negatives","arSummary":"الماضي البسيط للأفعال المنتظمة وغير المنتظمة، was / were، والنفي والسؤال","rules":[{"topic":"Past Simple: regular verbs","ar":"الماضي البسيط للأفعال المنتظمة","formula":"subject + verb-ed","note":"نستخدمه لحدث انتهى في الماضي. غالبًا نضيف ed للفعل المنتظم، مع مراعاة قواعد الإملاء.","example":"She visited the museum last week.","exAr":"زارت المتحف الأسبوع الماضي."},{"topic":"Past Simple: irregular verbs","ar":"الأفعال غير المنتظمة","formula":"subject + past form","note":"تتغير صورة بعض الأفعال ولا نضيف لها ed؛ يجب تعلم صورها الماضية كما وردت في المنهج.","example":"He went to school early. They won medals.","exAr":"ذهب إلى المدرسة مبكرًا. فازوا بميداليات."},{"topic":"Was / Were","ar":"كان في الماضي","formula":"I/He/She/It was | You/We/They were","note":"نستخدم was مع المفرد وI، وwere مع you والجمع.","example":"She was brave. They were helpful.","exAr":"كانت شجاعة. كانوا متعاونين."},{"topic":"Past questions and negatives","ar":"النفي والسؤال في الماضي","formula":"didn’t + base verb | Did + subject + base verb?","note":"بعد did وdidn’t نستخدم الفعل في صورته الأساسية.","example":"Did he help? He didn’t give up.","exAr":"هل ساعد؟ لم يستسلم."}]},"realTalk":[{"en":"Who is your role model?","ar":"من قدوتك؟","meaning":"Asking about a person someone admires.","example":"Who is your role model? — My mother is.","exAr":"من قدوتك؟ — أمي."},{"en":"I admire ... because ...","ar":"أُعجب بـ ... لأن ...","meaning":"Giving a reason for admiring someone.","example":"I admire her because she never gives up.","exAr":"أُعجب بها لأنها لا تستسلم أبدًا."}],"quiz":[{"q":"A person you admire and want to be like is a ___.","opts":["role model","screen time","strategy","community rule"],"ans":0,"skill":"Vocabulary","explanation":"A role model is someone whose example you admire."},{"q":"The word “inspire” means to ___.","opts":["discourage someone","encourage someone","ignore someone","confuse someone"],"ans":1,"skill":"Vocabulary","explanation":"To inspire is to motivate or encourage."},{"q":"Someone who tells the truth shows ___.","opts":["carelessness","fear","honesty","weakness"],"ans":2,"skill":"Vocabulary","explanation":"Honesty is the quality of being truthful."},{"q":"Malak won a gold medal. This was an important ___.","opts":["mistake","routine","challenge","achievement"],"ans":3,"skill":"Vocabulary in context","explanation":"An achievement is something successfully accomplished."},{"q":"Choose the correct past form: “Yesterday, he ___ his grandmother.”","opts":["visited","visit","visits","visiting"],"ans":0,"skill":"Past simple regular verbs","explanation":"Add -ed to the regular verb visit."},{"q":"They ___ a famous scientist last year.","opts":["meet","met","meets","meeting"],"ans":1,"skill":"Past simple irregular verbs","explanation":"The past form of meet is met."},{"q":"She ___ a brave leader.","opts":["were","are","was","be"],"ans":2,"skill":"Was / Were","explanation":"Use was with she."},{"q":"The students ___ proud of their project.","opts":["was","is","be","were"],"ans":3,"skill":"Was / Were","explanation":"Use were with a plural subject."},{"q":"Choose the correct negative sentence.","opts":["He didn’t help us.","He didn’t helped us.","He doesn’t helped us.","He not help us."],"ans":0,"skill":"Past simple negative","explanation":"Didn’t is followed by the base verb."},{"q":"___ they visit the museum yesterday?","opts":["Do","Did","Does","Were"],"ans":1,"skill":"Past simple questions","explanation":"Use did to form a past simple question."},{"q":"Which sentence is correct?","opts":["She goed home.","She goes home yesterday.","She went home.","She going home."],"ans":2,"skill":"Irregular verbs","explanation":"The past form of go is went."},{"q":"“Brave” is closest in meaning to ___.","opts":["afraid","careless","quiet","courageous"],"ans":3,"skill":"Synonyms","explanation":"Brave means courageous."},{"q":"Which is the opposite of “kind”?","opts":["unkind","caring","helpful","generous"],"ans":0,"skill":"Antonyms","explanation":"Unkind is the opposite of kind."},{"q":"A person who guides a team is a ___.","opts":["medal","leader","geographer","award"],"ans":1,"skill":"Vocabulary","explanation":"A leader guides others."},{"q":"Choose the correct question.","opts":["What did she achieved?","What she did achieve?","What did she achieve?","What does she achieved?"],"ans":2,"skill":"Past simple questions","explanation":"After did, use the base form achieve."},{"q":"Which sentence describes a finished past event?","opts":["He trains every day.","He is training now.","He will train tomorrow.","He trained yesterday."],"ans":3,"skill":"Past simple use","explanation":"Yesterday signals a completed past action."},{"q":"The suffix in “kindness” changes the adjective into a ___.","opts":["noun","verb","adverb","preposition"],"ans":0,"skill":"Word building","explanation":"-ness forms nouns from many adjectives."},{"q":"Choose the best word: “Her hard work ___ young students.”","opts":["inspiredly","inspires","inspiration","inspiringly"],"ans":1,"skill":"Vocabulary in context","explanation":"Inspires is the correct present-tense verb."},{"q":"Which behavior makes someone a positive role model?","opts":["Giving up easily","Treating others unfairly","Working hard and helping others","Taking credit for others’ work"],"ans":2,"skill":"Critical thinking","explanation":"Positive role models show effort and care."},{"q":"“They were determined.” The word determined describes ___.","opts":["a place","an action in progress","a time","a quality"],"ans":3,"skill":"Parts of speech","explanation":"Determined is an adjective describing a quality."}]},{"id":3,"tab":3,"title":"Unit 4: Smart Choices","arTitle":"الاختيارات الذكية","vocab":[{"en":"decision","pos":"n.","ar":"قرار","def":"A choice made after thinking."},{"en":"fair","pos":"adj.","ar":"عادل","def":"Treating people equally and reasonably."},{"en":"proud","pos":"adj.","ar":"فخور","def":"Feeling pleased about something done well."},{"en":"improve","pos":"v.","ar":"يحسن","def":"To make something better."},{"en":"promise","pos":"n./v.","ar":"وعد / يتعهد","def":"A statement that you will do something."},{"en":"choice","pos":"n.","ar":"اختيار","def":"An act of choosing between possibilities."},{"en":"face","pos":"v.","ar":"يواجه","def":"To deal with a difficult situation."},{"en":"positive","pos":"adj.","ar":"إيجابي","def":"Thinking about the good side or likely success."},{"en":"negative","pos":"adj.","ar":"سلبي","def":"Showing the bad side or lack of hope."},{"en":"responsible","pos":"adj.","ar":"مسؤول","def":"Able to make sensible decisions and accept duties."},{"en":"careless","pos":"adj.","ar":"مهمل","def":"Not giving enough attention or thought."},{"en":"wise","pos":"adj.","ar":"حكيم","def":"Showing good judgment."},{"en":"risk","pos":"n.","ar":"مخاطرة","def":"The possibility of danger or loss."},{"en":"problem-solving","pos":"n.","ar":"حل المشكلات","def":"The process of finding ways to deal with problems."},{"en":"influence","pos":"v./n.","ar":"يؤثر / تأثير","def":"To affect how someone thinks or acts."},{"en":"impact","pos":"n.","ar":"تأثير","def":"A strong effect or result."},{"en":"outcome","pos":"n.","ar":"نتيجة","def":"The final result of an action."},{"en":"consequence","pos":"n.","ar":"عاقبة / نتيجة","def":"A result of an action, often important."},{"en":"option","pos":"n.","ar":"خيار","def":"One of the possible choices."},{"en":"advice","pos":"n.","ar":"نصيحة","def":"An opinion about what someone should do."},{"en":"should","pos":"modal v.","ar":"ينبغي","def":"Used to give advice or say what is a good idea."},{"en":"shouldn’t","pos":"modal v.","ar":"لا ينبغي","def":"Used to advise someone not to do something."},{"en":"evaluate","ar":"يقيّم","pos":"v.","def":"To think carefully about something and judge its value."},{"en":"polite","ar":"مهذب","pos":"adj.","def":"Showing good manners and respect."},{"en":"uncomfortable","ar":"غير مرتاح","pos":"adj.","def":"Feeling uneasy or not relaxed."},{"en":"effectively","ar":"بفاعلية","pos":"adv.","def":"In a way that produces the intended result."},{"en":"judgment","ar":"حُكم / تقدير","pos":"n.","def":"The ability to make sensible decisions."},{"en":"honesty","ar":"أمانة / صدق","pos":"n.","def":"The quality of being truthful."},{"en":"save","ar":"يدخر / يوفر","pos":"v.","def":"To keep money or something for future use."},{"en":"spend","ar":"ينفق","pos":"v.","def":"To use money to buy something."},{"en":"convenience","ar":"ملاءمة / سهولة","pos":"n.","def":"The quality of being easy or useful."},{"en":"decide","ar":"يقرر","pos":"v.","def":"To choose what to do after thinking."},{"en":"alternative","ar":"بديل","pos":"n.","def":"Another choice that can be used instead."},{"en":"result","ar":"نتيجة","pos":"n.","def":"What happens because of an action or situation."},{"en":"advantage","ar":"ميزة","pos":"n.","def":"A positive point or benefit."},{"en":"disadvantage","ar":"عيب / سلبية","pos":"n.","def":"A negative point or problem."},{"en":"benefit","ar":"فائدة","pos":"n.","def":"A helpful or good result."},{"en":"take a risk","ar":"يخاطر","pos":"phr.","def":"To do something that may have a negative result."},{"en":"avoid","ar":"يتجنب","pos":"v.","def":"To stay away from something harmful or unwanted."},{"en":"avoidance","ar":"تجنب","pos":"n.","def":"The act of staying away from something."},{"en":"careful","ar":"حذر","pos":"adj.","def":"Thinking before acting to avoid mistakes or danger."},{"en":"carefully","ar":"بحذر / بعناية","pos":"adv.","def":"In a way that avoids mistakes or danger."},{"en":"harmful","ar":"ضار","pos":"adj.","def":"Causing damage or injury."},{"en":"harm","ar":"ضرر","pos":"n./v.","def":"Damage or injury to someone or something."},{"en":"healthy choice","ar":"اختيار صحي","pos":"n.","def":"A decision that supports health and well-being."},{"en":"unhealthy","ar":"غير صحي","pos":"adj.","def":"Not good for health."},{"en":"habit","ar":"عادة","pos":"n.","def":"Something a person does regularly."},{"en":"peer pressure","ar":"ضغط الأقران","pos":"n.","def":"Influence from people of the same age to behave in a certain way."},{"en":"persuade","ar":"يقنع","pos":"v.","def":"To make someone agree to do or believe something."},{"en":"refuse","ar":"يرفض","pos":"v.","def":"To say that you will not do or accept something."},{"en":"apologize","ar":"يعتذر","pos":"v.","def":"To say that you are sorry for something."},{"en":"conflict","ar":"خلاف / صراع","pos":"n.","def":"A serious disagreement between people or ideas."},{"en":"solution","ar":"حل","pos":"n.","def":"An answer to a problem."},{"en":"solve","ar":"يحل","pos":"v.","def":"To find an answer to a problem."},{"en":"calm down","ar":"يهدأ","pos":"phr.v.","def":"To become less upset or angry."},{"en":"get enough sleep","ar":"يحصل على قسط كافٍ من النوم","pos":"phr.","def":"To sleep for the amount of time the body needs."},{"en":"manage time","ar":"ينظم الوقت","pos":"phr.","def":"To plan how to use time effectively."},{"en":"think twice","ar":"يفكر مليًا","pos":"phr.","def":"To consider something carefully before acting."},{"en":"good judgment","ar":"حسن التقدير","pos":"n.","def":"The ability to make sensible decisions."},{"en":"self-control","ar":"ضبط النفس","pos":"n.","def":"The ability to control your feelings and actions."},{"en":"emergency","ar":"حالة طارئة","pos":"n.","def":"A serious unexpected situation that needs quick action."},{"en":"first aid","ar":"إسعافات أولية","pos":"n.","def":"Basic medical help given immediately after an injury."},{"en":"well-being","ar":"العافية","pos":"n.","def":"The state of being comfortable, healthy, and happy."},{"en":"self-confidence","ar":"الثقة بالنفس","pos":"n.","def":"Belief in your own abilities."},{"en":"think ahead","ar":"يفكر مسبقًا","pos":"phr.","def":"To consider what may happen in the future."},{"en":"make a choice","ar":"يتخذ قرارًا","pos":"phr.","def":"To choose one possibility from several."}],"synAnt":[{"word":"wise","syn":"sensible","ant":"foolish","ar":"حكيم","synAr":"عاقل","antAr":"أحمق"},{"word":"positive","syn":"hopeful","ant":"negative","ar":"إيجابي","synAr":"متفائل","antAr":"سلبي"},{"word":"careless","syn":"irresponsible","ant":"careful","ar":"مهمل","synAr":"غير مسؤول","antAr":"حريص"}],"derivatives":[{"verb":"decide","noun":"decision","adj":"decisive","vAr":"يقرر","nAr":"قرار","aAr":"حاسم"},{"verb":"influence","noun":"influence","adj":"influential","vAr":"يؤثر","nAr":"تأثير","aAr":"مؤثر"},{"verb":"care","noun":"care / carelessness","adj":"careful / careless","vAr":"يهتم","nAr":"اهتمام / إهمال","aAr":"حريص / مهمل"}],"prepositions":[{"en":"about","ar":"بشأن / عن","example":"Think about the consequences.","note":"توضح موضوع التفكير."},{"en":"for","ar":"من أجل","example":"This is a good choice for you.","note":"توضح المستفيد أو الغرض."},{"en":"between","ar":"بين","example":"Choose between the two options.","note":"تستخدم عند المفاضلة بين شيئين."}],"grammar":{"summary":"First conditional; should / shouldn’t for advice","arSummary":"الجملة الشرطية الأولى، و should / shouldn’t للنصيحة","rules":[{"topic":"First Conditional","ar":"الجملة الشرطية الأولى","formula":"If + present simple, will + base verb","note":"تستخدم للتعبير عن احتمال مستقبلي ممكن ونتيجته. يمكن أن يأتي جزء if في البداية أو النهاية.","example":"If you study hard, you will improve.","exAr":"إذا ذاكرت بجد، فسوف تتحسن."},{"topic":"First Conditional: negative","ar":"النفي في الشرط الأول","formula":"If + present simple, won’t + base verb","note":"نستخدم won’t للتعبير عن نتيجة منفية متوقعة.","example":"If you don’t plan, you won’t finish on time.","exAr":"إذا لم تخطط، فلن تنتهي في الوقت المحدد."},{"topic":"Should / Shouldn’t","ar":"النصيحة","formula":"should / shouldn’t + base verb","note":"نستخدم should للنصيحة، وshouldn’t للتحذير أو النصيحة بعدم فعل شيء.","example":"You should think before you decide. You shouldn’t take unnecessary risks.","exAr":"ينبغي أن تفكر قبل أن تقرر. لا ينبغي أن تخاطر دون داعٍ."}]},"realTalk":[{"en":"What should I do?","ar":"ماذا ينبغي أن أفعل؟","meaning":"Asking for advice.","example":"What should I do? — You should think carefully.","exAr":"ماذا ينبغي أن أفعل؟ — ينبغي أن تفكر بعناية."},{"en":"If I were you ...","ar":"لو كنت مكانك ...","meaning":"A common way to introduce advice; included as an enrichment expression, not a replacement for the unit target grammar.","example":"If I were you, I would ask for help.","exAr":"لو كنت مكانك، لطلبت المساعدة."}],"quiz":[{"q":"A “decision” is ___.","opts":["a choice made after thinking","a kind of device","a learning style","a past event"],"ans":0,"skill":"Vocabulary","explanation":"A decision is a choice."},{"q":"Which word means “the final result”?","opts":["promise","outcome","option","influence"],"ans":1,"skill":"Vocabulary","explanation":"Outcome means the result."},{"q":"A wise person usually ___.","opts":["acts without thinking","ignores advice","considers possible results","takes every risk"],"ans":2,"skill":"Vocabulary in context","explanation":"Wise people use good judgment."},{"q":"You ___ ask for advice when you are unsure.","opts":["shouldn’t","didn’t","aren’t","should"],"ans":3,"skill":"Should for advice","explanation":"Should introduces good advice."},{"q":"You ___ share your password with strangers.","opts":["shouldn’t","should","will","are"],"ans":0,"skill":"Shouldn’t for advice","explanation":"Shouldn’t advises against an unsafe action."},{"q":"If you study regularly, you ___ better results.","opts":["get","will get","got","getting"],"ans":1,"skill":"First conditional","explanation":"The result clause uses will + base verb."},{"q":"If it rains, we ___ the match.","opts":["cancelled","cancelling","will cancel","cancels"],"ans":2,"skill":"First conditional","explanation":"A future result takes will + base verb."},{"q":"Choose the correct first conditional sentence.","opts":["If I will hurry, I catch the bus.","If I hurried, I will catch the bus.","If I hurry, I caught the bus.","If I hurry, I will catch the bus."],"ans":3,"skill":"First conditional form","explanation":"Use present simple in the if-clause and will in the result."},{"q":"Which sentence gives advice?","opts":["You should compare the options.","If she calls, I will answer.","They visited yesterday.","I am reading now."],"ans":0,"skill":"Language function","explanation":"Should is used to give advice."},{"q":"If you don’t save your work, you ___ it.","opts":["lose","will lose","lost","losing"],"ans":1,"skill":"First conditional negative","explanation":"The result is expressed with will."},{"q":"“Careless” is the opposite of ___.","opts":["risky","negative","responsible","proud"],"ans":2,"skill":"Antonyms","explanation":"Responsible is the opposite of careless."},{"q":"Which word is closest in meaning to “fair”?","opts":["unjust","careless","negative","equal"],"ans":3,"skill":"Synonyms","explanation":"Fair can mean just or equal."},{"q":"Choose the correct form: “If he ___ carefully, he will avoid mistakes.”","opts":["thinks","think","will think","thinking"],"ans":0,"skill":"First conditional","explanation":"The if-clause uses present simple."},{"q":"Which word is a noun?","opts":["wisely","decision","decide","decisive"],"ans":1,"skill":"Word forms","explanation":"Decision is the noun form."},{"q":"A possible danger or loss is a ___.","opts":["benefit","promise","risk","choice"],"ans":2,"skill":"Vocabulary","explanation":"Risk means possibility of danger or loss."},{"q":"Which is the best advice for a difficult choice?","opts":["Choose immediately without thinking.","Ignore all information.","Let others decide every time.","Think about the possible consequences."],"ans":3,"skill":"Critical thinking","explanation":"Considering consequences supports sound decisions."},{"q":"If you make a promise, you should ___.","opts":["keep it","forget it","change it every day","hide it"],"ans":0,"skill":"Vocabulary in context","explanation":"To keep a promise is to do what you said."},{"q":"Choose the correct negative advice.","opts":["You shouldn’t wastes time.","You shouldn’t waste time.","You don’t should waste time.","You shouldn’t to waste time."],"ans":1,"skill":"Shouldn’t form","explanation":"Shouldn’t is followed by the base verb."},{"q":"“The new rule had a positive impact.” Impact means ___.","opts":["decision","promise","effect","option"],"ans":2,"skill":"Vocabulary","explanation":"Impact means effect or influence."},{"q":"Which sentence expresses a future possibility?","opts":["I practiced yesterday.","I practice every day.","I am practicing now.","If I practice, I will improve."],"ans":3,"skill":"Grammar in context","explanation":"The first conditional describes a real future possibility."}]},{"id":4,"tab":4,"title":"Unit 5: Future Dreams","arTitle":"أحلام المستقبل","vocab":[{"en":"ambition","pos":"n.","ar":"طموح","def":"A strong desire to achieve something."},{"en":"develop","pos":"v.","ar":"يطور","def":"To grow or make something better."},{"en":"opportunity","pos":"n.","ar":"فرصة","def":"A situation that makes it possible to do something."},{"en":"plan","pos":"n./v.","ar":"خطة / يخطط","def":"A set of actions intended to achieve a goal."},{"en":"path","pos":"n.","ar":"مسار / طريق","def":"A way or course toward a place or goal."},{"en":"passion","pos":"n.","ar":"شغف","def":"A strong interest or love for something."},{"en":"skill","pos":"n.","ar":"مهارة","def":"The ability to do something well."},{"en":"profession","pos":"n.","ar":"مهنة","def":"A type of job that needs special training or education."},{"en":"explore","pos":"v.","ar":"يستكشف","def":"To learn about or examine something."},{"en":"dream","pos":"n./v.","ar":"حلم","def":"A hope or ambition for the future."},{"en":"goal","pos":"n.","ar":"هدف","def":"Something a person works to achieve."},{"en":"talent","pos":"n.","ar":"موهبة","def":"A natural ability to do something well."},{"en":"education","pos":"n.","ar":"تعليم","def":"The process of learning and gaining knowledge."},{"en":"participate","pos":"v.","ar":"يشارك","def":"To take part in an activity."},{"en":"training","pos":"n.","ar":"تدريب","def":"The process of learning skills through practice."},{"en":"success","pos":"n.","ar":"نجاح","def":"The achievement of a desired result."},{"en":"achieve","pos":"v.","ar":"يحقق","def":"To succeed in doing or reaching something."},{"en":"shy","pos":"adj.","ar":"خجول","def":"Nervous or uncomfortable with other people."},{"en":"unique","pos":"adj.","ar":"فريد","def":"Being the only one of its kind."},{"en":"career","pos":"n.","ar":"مسار مهني","def":"The job or profession someone follows over time."},{"en":"scientist","pos":"n.","ar":"عالِم","def":"A person who studies science."},{"en":"engineer","pos":"n.","ar":"مهندس","def":"A person who designs or builds machines, structures, or systems."},{"en":"research","pos":"n./v.","ar":"بحث","def":"Careful study to discover facts."},{"en":"future plan","pos":"n.","ar":"خطة مستقبلية","def":"An intention about what someone will do later."},{"en":"job","ar":"وظيفة","pos":"n.","def":"The work that someone does to earn money."},{"en":"designer","ar":"مصمم","pos":"n.","def":"A person who plans how something will look or work."},{"en":"succeed","ar":"ينجح","pos":"v.","def":"To achieve what you want."},{"en":"interview","ar":"مقابلة","pos":"n.","def":"A meeting in which questions are asked, often for a job."},{"en":"vet","ar":"طبيب بيطري","pos":"n.","def":"A doctor who treats animals."},{"en":"treat","ar":"يعالج","pos":"v.","def":"To give medical care to a person or animal."},{"en":"helping","ar":"مساعدة","pos":"n./adj.","def":"Giving support or care to someone."},{"en":"graduate","ar":"يتخرج","pos":"v.","def":"To complete a course of study, especially at a school or university."},{"en":"occupation","ar":"وظيفة / مهنة","pos":"n.","def":"A person’s regular job or work."},{"en":"career path","ar":"مسار مهني","pos":"n.","def":"The route someone follows through working life."},{"en":"career goal","ar":"هدف مهني","pos":"n.","def":"A job-related result someone wants to achieve."},{"en":"ambitious","ar":"طموح","pos":"adj.","def":"Having a strong desire to succeed or achieve goals."},{"en":"aspiration","ar":"تطلع","pos":"n.","def":"A strong hope or desire for the future."},{"en":"dream job","ar":"وظيفة الأحلام","pos":"n.","def":"The job someone would most like to have."},{"en":"qualification","ar":"مؤهل","pos":"n.","def":"An ability or certificate needed for a job."},{"en":"degree","ar":"درجة جامعية","pos":"n.","def":"A qualification awarded by a university."},{"en":"university","ar":"جامعة","pos":"n.","def":"An institution where people study for degrees."},{"en":"college","ar":"كلية","pos":"n.","def":"An educational institution for further study."},{"en":"trainee","ar":"متدرب","pos":"n.","def":"A person learning how to do a particular job."},{"en":"soft skills","ar":"مهارات شخصية","pos":"n.","def":"Personal abilities such as communication and teamwork."},{"en":"communication skills","ar":"مهارات التواصل","pos":"n.","def":"The ability to share information clearly with others."},{"en":"teamwork","ar":"العمل الجماعي","pos":"n.","def":"Working well with other people toward a shared goal."},{"en":"leadership","ar":"قيادة","pos":"n.","def":"The ability to guide or manage a group."},{"en":"creative thinking","ar":"التفكير الإبداعي","pos":"n.","def":"Thinking of new and original ideas."},{"en":"problem solver","ar":"شخص يجيد حل المشكلات","pos":"n.","def":"A person who can find effective answers to problems."},{"en":"experience","ar":"خبرة","pos":"n.","def":"Knowledge or skill gained by doing something."},{"en":"experienced","ar":"ذو خبرة","pos":"adj.","def":"Having knowledge gained from doing something for a long time."},{"en":"apply for a job","ar":"يتقدم لوظيفة","pos":"phr.","def":"To formally ask to be considered for a job."},{"en":"employer","ar":"صاحب العمل","pos":"n.","def":"A person or organization that gives people jobs."},{"en":"employee","ar":"موظف","pos":"n.","def":"A person who works for an organization."},{"en":"salary","ar":"راتب","pos":"n.","def":"Money paid regularly for doing a job."},{"en":"earn","ar":"يكسب","pos":"v.","def":"To receive money for work."},{"en":"volunteer","ar":"يتطوع / متطوع","pos":"v./n.","def":"To offer to work without being paid."},{"en":"set a goal","ar":"يحدد هدفًا","pos":"phr.","def":"To decide what you want to achieve."},{"en":"work towards","ar":"يسعى إلى","pos":"phr.v.","def":"To make progress toward achieving something."},{"en":"architect","ar":"مهندس معماري","pos":"n.","def":"A person who designs buildings."},{"en":"researcher","ar":"باحث","pos":"n.","def":"A person who studies a subject to discover new information."},{"en":"entrepreneur","ar":"رائد أعمال","pos":"n.","def":"A person who starts and runs a business."},{"en":"job seeker","ar":"باحث عن عمل","pos":"n.","def":"A person who is looking for a job."},{"en":"workplace","ar":"مكان العمل","pos":"n.","def":"A place where people do their jobs."},{"en":"career advice","ar":"نصيحة مهنية","pos":"n.","def":"Guidance about choosing or developing a career."}],"synAnt":[{"word":"ambition","syn":"aspiration","ant":"lack of aim","ar":"طموح","synAr":"تطلع","antAr":"انعدام الهدف"},{"word":"unique","syn":"distinctive","ant":"ordinary","ar":"فريد","synAr":"مميز","antAr":"عادي"},{"word":"achieve","syn":"accomplish","ant":"fail","ar":"يحقق","synAr":"ينجز","antAr":"يفشل"}],"derivatives":[{"verb":"achieve","noun":"achievement","adj":"achievable","vAr":"يحقق","nAr":"إنجاز","aAr":"قابل للتحقيق"},{"verb":"succeed","noun":"success","adj":"successful","vAr":"ينجح","nAr":"نجاح","aAr":"ناجح"},{"verb":"educate","noun":"education","adj":"educational","vAr":"يعلم","nAr":"تعليم","aAr":"تعليمي"}],"prepositions":[{"en":"in","ar":"في","example":"She is interested in science.","note":"تأتي في التعبير interested in."},{"en":"for","ar":"من أجل","example":"He is training for his future career.","note":"توضح الغرض."},{"en":"as","ar":"بصفته / كـ","example":"I want to work as an engineer.","note":"تستخدم لذكر الوظيفة أو الدور."}],"grammar":{"summary":"Going to for future plans and intentions","arSummary":"استخدام going to للتعبير عن الخطط والنوايا المستقبلية","rules":[{"topic":"Going to: affirmative","ar":"going to في الإثبات","formula":"am/is/are + going to + base verb","note":"نستخدمها للتعبير عن خطة أو نية مستقبلية مقررة.","example":"I am going to study engineering. She is going to explore new careers.","exAr":"سوف أدرس الهندسة. سوف تستكشف مهنًا جديدة."},{"topic":"Going to: negative and questions","ar":"النفي والسؤال","formula":"am not / isn’t / aren’t going to + base verb | Am/Is/Are + subject + going to + base verb?","note":"يتغير فعل be حسب الفاعل، ويظل الفعل بعد going to في المصدر.","example":"They aren’t going to travel. Are you going to participate?","exAr":"لن يسافروا. هل ستشارك؟"},{"topic":"Future plans: time expressions","ar":"تعبيرات الزمن المستقبلية","formula":"tomorrow | next week | next year | in the future","note":"تساعد تعبيرات الزمن على تحديد وقت الخطة، لكنها لا تغير تركيب going to.","example":"He is going to start training next month.","exAr":"سيبدأ التدريب الشهر القادم."}]},"realTalk":[{"en":"What are you going to be?","ar":"ماذا تنوي أن تصبح؟","meaning":"Asking about a future career intention.","example":"What are you going to be? — I am going to be an engineer.","exAr":"ماذا تنوي أن تصبح؟ — أنوي أن أصبح مهندسًا."},{"en":"I hope to ...","ar":"آمل أن ...","meaning":"Expressing a hope or future ambition.","example":"I hope to help people.","exAr":"آمل أن أساعد الناس."}],"quiz":[{"q":"A strong desire to achieve something is ___.","opts":["ambition","screen time","consequence","routine"],"ans":0,"skill":"Vocabulary","explanation":"Ambition is a strong desire to succeed."},{"q":"A person who studies science is a ___.","opts":["geographer","scientist","leader","volunteer"],"ans":1,"skill":"Vocabulary","explanation":"A scientist studies science."},{"q":"Which word means “a natural ability”?","opts":["opportunity","training","talent","path"],"ans":2,"skill":"Vocabulary","explanation":"Talent is a natural ability."},{"q":"I ___ going to become a doctor.","opts":["is","are","be","am"],"ans":3,"skill":"Going to","explanation":"Use am with I."},{"q":"She is going to ___ a new skill.","opts":["learn","learns","learning","learned"],"ans":0,"skill":"Going to form","explanation":"Going to is followed by the base verb."},{"q":"They ___ going to participate in the competition.","opts":["is","are","am","be"],"ans":1,"skill":"Going to","explanation":"Use are with they."},{"q":"___ he going to explore different careers?","opts":["Do","Does","Is","Are"],"ans":2,"skill":"Going to questions","explanation":"Use is with he."},{"q":"Choose the correct negative sentence.","opts":["I not am going to give up.","I don’t going to give up.","I am not go to give up.","I am not going to give up."],"ans":3,"skill":"Going to negative","explanation":"Place not after am."},{"q":"Which sentence expresses a future plan?","opts":["She is going to study medicine.","She studies every day.","She studied yesterday.","She is studying now."],"ans":0,"skill":"Grammar in context","explanation":"Going to expresses an intention or plan."},{"q":"A “profession” is ___.","opts":["a school subject only","a type of job","a personal quality","a learning tool"],"ans":1,"skill":"Vocabulary","explanation":"A profession is an occupation requiring knowledge or training."},{"q":"To “achieve” a goal means to ___.","opts":["forget it","change it randomly","reach it successfully","avoid it"],"ans":2,"skill":"Vocabulary","explanation":"Achieve means succeed in reaching."},{"q":"Which is the best example of a future goal?","opts":["I went to school.","I eat breakfast.","I am reading now.","I am going to improve my English."],"ans":3,"skill":"Applying grammar","explanation":"The sentence states a future intention."},{"q":"Choose the correct question.","opts":["Are you going to join the club?","Do you going to join the club?","Are you go to join the club?","Is you going to join the club?"],"ans":0,"skill":"Going to questions","explanation":"Are agrees with you."},{"q":"“Unique” means ___.","opts":["ordinary","one of a kind","the same as all others","unsuccessful"],"ans":1,"skill":"Vocabulary","explanation":"Unique means special or one of a kind."},{"q":"Which word is closest in meaning to “chance”?","opts":["ambition","training","opportunity","education"],"ans":2,"skill":"Synonyms","explanation":"Opportunity means a chance."},{"q":"A good career plan should include ___.","opts":["only wishes","no practice","avoiding education","goals and steps"],"ans":3,"skill":"Critical thinking","explanation":"Plans connect goals with practical steps."},{"q":"“Shy” describes someone who may feel ___.","opts":["nervous with other people","confident in every crowd","very ambitious","highly trained"],"ans":0,"skill":"Vocabulary","explanation":"Shy means nervous or uncomfortable socially."},{"q":"Which sentence is grammatically correct?","opts":["He are going to train.","He is going to train.","He going to train.","He is going train."],"ans":1,"skill":"Going to form","explanation":"He takes is going to + base verb."},{"q":"Which word names the process of learning skills through practice?","opts":["talent","dream","training","path"],"ans":2,"skill":"Vocabulary","explanation":"Training develops skills through practice."},{"q":"Choose the best next step after choosing a dream job.","opts":["Ignore the required skills.","Wait without planning.","Stop learning new things.","Find out what education and training it needs."],"ans":3,"skill":"Career awareness","explanation":"Researching requirements makes the goal actionable."}]},{"id":5,"tab":5,"title":"Unit 6: Global Citizens","arTitle":"المواطنون العالميون","vocab":[{"en":"global citizen","pos":"n.","ar":"مواطن عالمي","def":"A person who understands and cares about the wider world."},{"en":"community","pos":"n.","ar":"مجتمع","def":"People living or working together in one area."},{"en":"rule","pos":"n.","ar":"قاعدة","def":"An instruction about what people must or must not do."},{"en":"improve","pos":"v.","ar":"يحسن","def":"To make something better."},{"en":"fair","pos":"adj.","ar":"عادل","def":"Treating people equally."},{"en":"respect","pos":"v./n.","ar":"يحترم / احترام","def":"To treat people and their rights as important."},{"en":"encourage","pos":"v.","ar":"يشجع","def":"To give someone support or confidence."},{"en":"volunteer","pos":"n./v.","ar":"متطوع / يتطوع","def":"A person who helps willingly without being paid."},{"en":"responsibility","pos":"n.","ar":"مسؤولية","def":"A duty that you are expected to take care of."},{"en":"environment","pos":"n.","ar":"بيئة","def":"The natural world around us."},{"en":"culture","pos":"n.","ar":"ثقافة","def":"The ideas, customs, and way of life of a group."},{"en":"diversity","pos":"n.","ar":"تنوع","def":"The presence of different people, ideas, or cultures."},{"en":"rights","pos":"n.","ar":"حقوق","def":"Things people are allowed or entitled to have."},{"en":"duties","pos":"n.","ar":"واجبات","def":"Tasks or responsibilities people should do."},{"en":"participate","pos":"v.","ar":"يشارك","def":"To take part in an activity."},{"en":"impact","pos":"n.","ar":"تأثير","def":"A strong effect or influence."},{"en":"protect","pos":"v.","ar":"يحمي","def":"To keep someone or something safe."},{"en":"unfair","pos":"adj.","ar":"غير عادل","def":"Not treating people equally or justly."},{"en":"cooperation","pos":"n.","ar":"تعاون","def":"Working together toward a shared goal."},{"en":"teamwork","pos":"n.","ar":"عمل جماعي","def":"The activity of working well with others."},{"en":"global","pos":"adj.","ar":"عالمي","def":"Relating to the whole world."},{"en":"local","pos":"adj.","ar":"محلي","def":"Relating to a particular area or community."},{"en":"save","pos":"v.","ar":"ينقذ / يوفر / يحافظ على","def":"To keep safe or prevent waste or loss."},{"en":"waste","pos":"v./n.","ar":"يهدر / نفايات","def":"To use carelessly or unwanted material."},{"en":"world","ar":"العالم","pos":"n.","def":"The earth and all its people and places."},{"en":"project","ar":"مشروع","pos":"n.","def":"A planned piece of work or activity."},{"en":"proud","ar":"فخور","pos":"adj.","def":"Feeling pleased about something you or others have done."},{"en":"poster","ar":"ملصق","pos":"n.","def":"A large printed notice or picture used to give information."},{"en":"share","ar":"يشارك","pos":"v.","def":"To give part of something or let others use or know it."},{"en":"planet","ar":"كوكب","pos":"n.","def":"A large object that moves around a star."},{"en":"action","ar":"فعل / إجراء","pos":"n.","def":"Something that a person does."},{"en":"difference","ar":"اختلاف / فرق","pos":"n.","def":"A way in which people or things are not the same."},{"en":"care","ar":"رعاية / يهتم","pos":"n./v.","def":"Attention, kindness, or protection given to someone or something."},{"en":"law","ar":"قانون","pos":"n.","def":"An official rule that people must obey."},{"en":"rubbish","ar":"قمامة","pos":"n.","def":"Things that people throw away because they are not wanted."},{"en":"recycle","ar":"يعيد التدوير","pos":"v.","def":"To treat used materials so they can be used again."},{"en":"electricity","ar":"كهرباء","pos":"n.","def":"A form of energy used to power lights and devices."},{"en":"tradition","ar":"تقليد","pos":"n.","def":"A belief or custom passed from one generation to another."},{"en":"fairness","ar":"إنصاف / عدالة","pos":"n.","def":"The quality of treating people equally."},{"en":"citizenship","ar":"مواطنة","pos":"n.","def":"The state of being a member of a community or country."},{"en":"citizen","ar":"مواطن","pos":"n.","def":"A member of a country or community."},{"en":"neighborhood","ar":"حي","pos":"n.","def":"The area around where people live."},{"en":"society","ar":"مجتمع","pos":"n.","def":"People living together in an organized group."},{"en":"volunteer work","ar":"عمل تطوعي","pos":"n.","def":"Work done willingly without payment to help others."},{"en":"charity","ar":"عمل خيري / جمعية خيرية","pos":"n.","def":"Help given to people in need, or an organization that provides it."},{"en":"donate","ar":"يتبرع","pos":"v.","def":"To give money or things to help others."},{"en":"donation","ar":"تبرع","pos":"n.","def":"Money or things given to help others."},{"en":"public service","ar":"خدمة عامة","pos":"n.","def":"A service provided for the benefit of everyone."},{"en":"responsible citizen","ar":"مواطن مسؤول","pos":"n.","def":"A person who acts fairly and helps the community."},{"en":"respectful","ar":"محترم","pos":"adj.","def":"Showing care and respect for others."},{"en":"different cultures","ar":"ثقافات مختلفة","pos":"n.","def":"Ways of life and traditions belonging to different groups."},{"en":"equality","ar":"مساواة","pos":"n.","def":"The state of having the same rights and opportunities."},{"en":"equal","ar":"متساوٍ","pos":"adj.","def":"Having the same rights, status, or opportunities."},{"en":"justice","ar":"عدالة","pos":"n.","def":"Fair treatment according to what is right."},{"en":"rights and duties","ar":"حقوق وواجبات","pos":"n.","def":"What people are entitled to and what they are expected to do."},{"en":"pollution","ar":"تلوث","pos":"n.","def":"Harmful substances or waste in the environment."},{"en":"pollute","ar":"يلوث","pos":"v.","def":"To make air, water, or land dirty or harmful."},{"en":"recycling","ar":"إعادة التدوير","pos":"n.","def":"The process of using materials again."},{"en":"reduce","ar":"يقلل","pos":"v.","def":"To make something smaller in amount or size."},{"en":"reuse","ar":"يعيد الاستخدام","pos":"v.","def":"To use something again instead of throwing it away."},{"en":"save energy","ar":"يوفر الطاقة","pos":"phr.","def":"To use less electricity or fuel."},{"en":"save water","ar":"يرشد استهلاك المياه","pos":"phr.","def":"To use water carefully and avoid wasting it."},{"en":"climate change","ar":"تغير المناخ","pos":"n.","def":"Long-term changes in the Earth’s temperatures and weather patterns."},{"en":"natural resources","ar":"موارد طبيعية","pos":"n.","def":"Useful materials found in nature, such as water and forests."},{"en":"sustainable","ar":"مستدام","pos":"adj.","def":"Able to continue without damaging resources or the environment."},{"en":"global problem","ar":"مشكلة عالمية","pos":"n.","def":"A problem that affects people in many parts of the world."},{"en":"local problem","ar":"مشكلة محلية","pos":"n.","def":"A problem that affects a particular area or community."},{"en":"peace","ar":"سلام","pos":"n.","def":"A situation without war or violence."},{"en":"empathy","ar":"تعاطف","pos":"n.","def":"The ability to understand and share another person’s feelings."},{"en":"conserve","ar":"يحافظ على الموارد","pos":"v.","def":"To protect something by using it carefully."},{"en":"wildlife","ar":"الحياة البرية","pos":"n.","def":"Animals and plants that live in natural areas."},{"en":"natural habitat","ar":"موطن طبيعي","pos":"n.","def":"The place where an animal or plant normally lives."},{"en":"community project","ar":"مشروع مجتمعي","pos":"n.","def":"An activity planned to improve a local community."}],"synAnt":[{"word":"encourage","syn":"support","ant":"discourage","ar":"يشجع","synAr":"يدعم","antAr":"يثبط"},{"word":"fair","syn":"just","ant":"unfair","ar":"عادل","synAr":"منصف","antAr":"غير عادل"},{"word":"protect","syn":"safeguard","ant":"endanger","ar":"يحمي","synAr":"يصون","antAr":"يعرض للخطر"}],"derivatives":[{"verb":"protect","noun":"protection","adj":"protective","vAr":"يحمي","nAr":"حماية","aAr":"وقائي"},{"verb":"encourage","noun":"encouragement","adj":"encouraging","vAr":"يشجع","nAr":"تشجيع","aAr":"مشجع"},{"verb":"participate","noun":"participation","adj":"participatory","vAr":"يشارك","nAr":"مشاركة","aAr":"تشاركي"}],"prepositions":[{"en":"for","ar":"من أجل","example":"We must care for our environment.","note":"تأتي في التعبير care for."},{"en":"with","ar":"مع","example":"We work with our community.","note":"توضح العمل المشترك."},{"en":"in","ar":"في","example":"Everyone can participate in the project.","note":"تأتي في التعبير participate in."}],"grammar":{"summary":"Must / mustn’t for rules and obligations; review of key tenses","arSummary":"must / mustn’t للقواعد والالتزامات، ومراجعة الأزمنة الأساسية","rules":[{"topic":"Must / Mustn’t","ar":"الإلزام والمنع","formula":"must + base verb | mustn’t + base verb","note":"نستخدم must للتعبير عن واجب أو ضرورة، وmustn’t للتعبير عن المنع. لا نضيف s للفعل بعد must.","example":"We must protect the environment. We mustn’t waste water.","exAr":"يجب أن نحمي البيئة. يجب ألا نهدر الماء."},{"topic":"Must in questions and negatives","ar":"السؤال والنفي مع must","formula":"Must + subject + base verb? | mustn’t + base verb","note":"نبدأ السؤال بـ Must، وتظل صيغة الفعل الأساسية بعده.","example":"Must we follow the rules? Yes, we must.","exAr":"هل يجب أن نتبع القواعد؟ نعم."},{"topic":"Tense review","ar":"مراجعة الأزمنة","formula":"Present simple | Present continuous | Past simple | First conditional | Going to","note":"نحدد الزمن من معنى الجملة والكلمات الدالة والسياق، لا من كلمة منفردة فقط.","example":"She volunteers every week. They are cleaning now. He helped yesterday.","exAr":"هي تتطوع كل أسبوع. هم ينظفون الآن. هو ساعد أمس."}]},"realTalk":[{"en":"What must we do?","ar":"ماذا يجب علينا أن نفعل؟","meaning":"Asking about duties or rules.","example":"What must we do? — We must keep our school clean.","exAr":"ماذا يجب علينا أن نفعل؟ — يجب أن نحافظ على نظافة مدرستنا."},{"en":"We mustn’t ...","ar":"يجب ألا ...","meaning":"Stating a prohibition.","example":"We mustn’t waste water.","exAr":"يجب ألا نهدر الماء."}],"quiz":[{"q":"A person who cares about people and the world is a ___.","opts":["global citizen","screen user","scientist","role model only"],"ans":0,"skill":"Vocabulary","explanation":"A global citizen considers wider responsibilities."},{"q":"A volunteer is someone who ___.","opts":["breaks every rule","helps willingly","wastes resources","avoids the community"],"ans":1,"skill":"Vocabulary","explanation":"Volunteers offer help willingly."},{"q":"Which word means “the natural world around us”?","opts":["culture","diversity","environment","community"],"ans":2,"skill":"Vocabulary","explanation":"Environment refers to our surroundings and nature."},{"q":"We ___ respect other people’s rights.","opts":["mustn’t","doesn’t","aren’t","must"],"ans":3,"skill":"Must for obligation","explanation":"Must expresses an obligation."},{"q":"You ___ throw rubbish into the river.","opts":["mustn’t","must","are","can to"],"ans":0,"skill":"Mustn’t for prohibition","explanation":"Mustn’t expresses something that is not allowed."},{"q":"Choose the correct sentence.","opts":["She must helps her community.","She must help her community.","She must to help her community.","She must helping her community."],"ans":1,"skill":"Must form","explanation":"Must is followed by the base verb."},{"q":"___ we follow the school rules?","opts":["Are","Do","Must","Does"],"ans":2,"skill":"Must questions","explanation":"Start a question with must."},{"q":"“Unfair” is the opposite of ___.","opts":["local","global","different","fair"],"ans":3,"skill":"Antonyms","explanation":"Fair and unfair are opposites."},{"q":"To encourage someone means to ___.","opts":["support them","make them waste","ignore them","treat them unfairly"],"ans":0,"skill":"Vocabulary","explanation":"Encourage means give support or confidence."},{"q":"Which action shows respect for diversity?","opts":["Making fun of other cultures","Listening to different opinions","Rejecting everyone who is different","Ignoring other people’s rights"],"ans":1,"skill":"Global citizenship","explanation":"Respect means valuing differences and opinions."},{"q":"Choose the present simple sentence.","opts":["They are cleaning the park now.","They cleaned the park yesterday.","They clean the park every Friday.","They will clean the park tomorrow."],"ans":2,"skill":"Tense review","explanation":"Every Friday signals a routine."},{"q":"“Look! The children ___ trees.”","opts":["plant","plants","planted","are planting"],"ans":3,"skill":"Tense review: present continuous","explanation":"Look signals an action happening now."},{"q":"Last week, our class ___ a community project.","opts":["started","starts","start","is starting"],"ans":0,"skill":"Tense review: past simple","explanation":"Last week signals the past."},{"q":"If people recycle, they ___ less waste.","opts":["produce","will produce","produced","are producing"],"ans":1,"skill":"Tense review: first conditional","explanation":"The result clause uses will + base verb."},{"q":"We are going to ___ a clean-up day next week.","opts":["organizes","organized","organize","organizing"],"ans":2,"skill":"Tense review: going to","explanation":"Going to is followed by the base verb."},{"q":"Which word means “working together”?","opts":["competition","pollution","decision","cooperation"],"ans":3,"skill":"Vocabulary","explanation":"Cooperation is working together."},{"q":"People have rights and ___.","opts":["duties","screens","dreams","devices"],"ans":0,"skill":"Vocabulary","explanation":"Duties are responsibilities."},{"q":"Which action protects the environment?","opts":["Wasting water","Saving water and recycling","Leaving rubbish outdoors","Burning plastic"],"ans":1,"skill":"Applying vocabulary","explanation":"Saving water and recycling help protect the environment."},{"q":"“Global” means ___.","opts":["related to one classroom","related to yesterday","related to the whole world","related to one person only"],"ans":2,"skill":"Vocabulary","explanation":"Global refers to the whole world."},{"q":"Which statement is a rule, not advice?","opts":["You should try this book.","You could ask a friend.","You might enjoy the activity.","You must wear a safety helmet here."],"ans":3,"skill":"Language function","explanation":"Must expresses an obligation or rule."}]}];;
+
+let currentUnit = 0;
+let searchLang = "en"; // 'en' or 'ar'
+let speechRate = 1.0;
+let speechAccent = "en-US"; // 'en-US' or 'en-GB'
+let selectedAnswers = {};
+let checkedQuizzes = {};
+let flippedCards = {};
+let studiedWords = {};
+let activeRecognition = null;
+
+function escapeJs(str) {
+  return String(str).split('\\').join('\\\\').split("'").join("\\'");
+}
+
+function clearSpeakingHighlight() {
+  document.querySelectorAll(".speaking-now").forEach(el => el.classList.remove("speaking-now"));
+}
+
+function highlightElementWhileSpeaking(triggerEl) {
+  clearSpeakingHighlight();
+  if (!triggerEl) return;
+  const host = triggerEl.closest(".vocab-card, .q-card, tr, .prep-item");
+  if (host) host.classList.add("speaking-now");
+}
+
+function speakText(text, triggerEl = null, wordKey = null) {
+  if (wordKey) {
+    studiedWords[wordKey] = true;
+    updateHeroProgress();
+  }
+  if (!("speechSynthesis" in window)) {
+    alert("Your browser does not support text-to-speech pronunciation.");
+    return;
+  }
+  window.speechSynthesis.cancel();
+  highlightElementWhileSpeaking(triggerEl);
+
+  const cleanText = String(text).replace(/\.\.\./g, " ").replace(/\//g, " or ");
+  const utter = new SpeechSynthesisUtterance(cleanText);
+  utter.lang = speechAccent;
+
+  const voices = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+  if (voices.length > 0) {
+    const exactVoice = voices.find(v => v.lang && v.lang.toLowerCase() === speechAccent.toLowerCase());
+    const prefixVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith(speechAccent.slice(0, 2).toLowerCase()));
+    if (exactVoice) utter.voice = exactVoice;
+    else if (prefixVoice) utter.voice = prefixVoice;
+  }
+
+  utter.rate = speechRate;
+  utter.onend = () => clearSpeakingHighlight();
+  utter.onerror = () => clearSpeakingHighlight();
+  window.speechSynthesis.speak(utter);
+}
+
+function speakQuestion(unitId, qIdx, triggerEl = null) {
+  const unit = unitsData.find(u => u.id === Number(unitId));
+  if (!unit || !unit.quiz[qIdx]) return;
+  const spoken = unit.quiz[qIdx].q.replace(/______/g, " ... ").replace(/\s+/g, " ").trim();
+  speakText(spoken, triggerEl);
+}
+
+function toggleAccent() {
+  const btn = document.getElementById("accentBtn");
+  if (speechAccent === "en-US") {
+    speechAccent = "en-GB";
+    btn.textContent = "🇬🇧 UK";
+    btn.classList.add("uk-mode");
+  } else {
+    speechAccent = "en-US";
+    btn.textContent = "🇺🇸 US";
+    btn.classList.remove("uk-mode");
+  }
+}
+
+function toggleSpeed() {
+  const btn = document.getElementById("speedBtn");
+  if (speechRate === 1.0) {
+    speechRate = 0.72;
+    btn.textContent = "🐢 Speed: Slow";
+    btn.classList.add("active-toggle");
+  } else {
+    speechRate = 1.0;
+    btn.textContent = "🐢 Speed: Normal";
+    btn.classList.remove("active-toggle");
+  }
+}
+
+function toggleArabic() {
+  const btn = document.getElementById("hideArBtn");
+  document.body.classList.toggle("hide-arabic");
+  const hidden = document.body.classList.contains("hide-arabic");
+  btn.textContent = hidden ? "👁️ Show Arabic" : "👁️ Hide Arabic";
+  btn.classList.toggle("active-toggle", hidden);
+}
+
+function toggleFocusMode() {
+  const btn = document.getElementById("focusBtn");
+  document.body.classList.toggle("focus-mode");
+  const isFocus = document.body.classList.contains("focus-mode");
+  btn.textContent = isFocus ? "🚪 Exit Focus" : "🎯 Focus";
+  btn.classList.toggle("active-toggle", isFocus);
+}
+
+function toggleFlipCard(cardKey, event) {
+  if (event && event.target && event.target.closest(".speak-btn")) return;
+  flippedCards[cardKey] = !flippedCards[cardKey];
+  studiedWords[cardKey] = true;
+  renderContent(true);
+}
+
+function updateHeroProgress() {
+  const u = unitsData.find(item => item.id === currentUnit);
+  if (!u) return;
+  const totalTasks = u.vocab.length + u.quiz.length;
+  let completedTasks = 0;
+
+  u.vocab.forEach((_, idx) => {
+    if (studiedWords[`${u.id}_v_${idx}`]) completedTasks++;
+  });
+  u.quiz.forEach((_, idx) => {
+    if (selectedAnswers[`${u.id}_${idx}`] !== undefined) completedTasks++;
+  });
+
+  const pct = totalTasks > 0 ? Math.min(100, Math.round((completedTasks / totalTasks) * 100)) : 0;
+  const labelEl = document.getElementById("heroProgressLabel");
+  const pctEl = document.getElementById("heroProgressPct");
+  const fillEl = document.getElementById("heroProgressFill");
+
+  if (labelEl) labelEl.textContent = `📊 ${u.title} Progress: ${completedTasks} / ${totalTasks} activities`;
+  if (pctEl) pctEl.textContent = `${pct}%`;
+  if (fillEl) fillEl.style.width = `${pct}%`;
+}
+
+function toggleSearchLang() {
+  searchLang = (searchLang === "en") ? "ar" : "en";
+  const langBtn = document.getElementById("searchLangBtn");
+  const input = document.getElementById("searchInput");
+  const statusEl = document.getElementById("voiceStatus");
+
+  if (activeRecognition) {
+    activeRecognition.stop();
+    activeRecognition = null;
+    document.getElementById("voiceBtn").classList.remove("listening");
+  }
+
+  if (searchLang === "ar") {
+    langBtn.textContent = "عربي";
+    langBtn.classList.add("ar-mode");
+    input.placeholder = "ابحث بالعربية عن المعنى...";
+    input.dir = "rtl";
+    statusEl.textContent = "البحث: عربي";
+  } else {
+    langBtn.textContent = "EN";
+    langBtn.classList.remove("ar-mode");
+    input.placeholder = "Search English word...";
+    input.dir = "ltr";
+    statusEl.textContent = "Search: English";
+  }
+  input.value = "";
+  renderContent();
+}
+
+function startVoiceSearch() {
+  const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+  const voiceBtn = document.getElementById("voiceBtn");
+  const statusEl = document.getElementById("voiceStatus");
+
+  if (!SpeechRec) {
+    statusEl.textContent = searchLang === "ar" ? "المتصفح لا يدعم الصوت" : "Voice not supported";
+    return;
+  }
+
+  if (window.location.protocol === "file:") {
+    statusEl.textContent = searchLang === "ar" ? "افتح عبر HTTPS أو خادم للميكروفون" : "Use HTTPS / server for mic";
+  }
+
+  if (activeRecognition) {
+    activeRecognition.stop();
+    activeRecognition = null;
+    voiceBtn.classList.remove("listening");
+    return;
+  }
+
+  const rec = new SpeechRec();
+  activeRecognition = rec;
+  rec.lang = (searchLang === "ar") ? "ar-EG" : "en-US";
+  rec.interimResults = false;
+  rec.maxAlternatives = 1;
+
+  voiceBtn.classList.add("listening");
+  statusEl.textContent = (searchLang === "ar") ? "جاري الاستماع..." : "Listening...";
+
+  rec.onresult = (event) => {
+    const transcript = event.results[0][0].transcript.trim();
+    const input = document.getElementById("searchInput");
+    input.value = transcript;
+    statusEl.textContent = `"${transcript}"`;
+    renderContent();
+  };
+
+  rec.onerror = (event) => {
+    const err = event && event.error ? event.error : "unknown";
+    if (err === "not-allowed" || err === "service-not-allowed") {
+      statusEl.textContent = searchLang === "ar" ? "اسمح بالوصول للميكروفون" : "Allow microphone permission";
+    } else if (err === "no-speech") {
+      statusEl.textContent = searchLang === "ar" ? "لم يُلتقط صوت — تحدّث بوضوح" : "No speech detected";
+    } else if (err === "audio-capture") {
+      statusEl.textContent = searchLang === "ar" ? "لا يوجد ميكروفون متاح" : "No microphone found";
+    } else if (err === "network") {
+      statusEl.textContent = searchLang === "ar" ? "تحقق من اتصال الإنترنت" : "Network error";
+    } else {
+      statusEl.textContent = searchLang === "ar" ? "تعذر التعرف على الصوت" : "Voice recognition error";
+    }
+  };
+
+  rec.onend = () => {
+    voiceBtn.classList.remove("listening");
+    activeRecognition = null;
+  };
+
+  try {
+    rec.start();
+  } catch (e) {
+    voiceBtn.classList.remove("listening");
+    activeRecognition = null;
+    statusEl.textContent = searchLang === "ar" ? "تعذر تشغيل الميكروفون" : "Could not start mic";
+  }
+}
+
+function renderTabs() {
+  const tabsEl = document.getElementById("unitTabs");
+  tabsEl.innerHTML = unitsData.map(u => {
+    const unitClass = u.id === 4 ? "u-expansion" : `u-unit${u.id < 4 ? u.id + 1 : u.id}`;
+    return `
+      <button type="button" class="tab-btn ${unitClass} ${u.id === currentUnit ? "active" : ""}" onclick="selectUnit('${u.id}')">
+        ${u.title}
+      </button>
+    `;
+  }).join("");
+}
+
+function selectUnit(id) {
+  currentUnit = Number(id);
+  document.getElementById("searchInput").value = "";
+  document.getElementById("voiceStatus").textContent = "";
+  renderTabs();
+  renderContent();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function chooseOption(unitId, qIdx, optIdx) {
+  if (checkedQuizzes[unitId]) return;
+  selectedAnswers[`${unitId}_${qIdx}`] = optIdx;
+  renderContent(true);
+}
+
+function checkMyAnswers(unitId) {
+  checkedQuizzes[unitId] = true;
+  renderContent(true);
+}
+
+function retryMistakesOnly(unitId) {
+  const unit = unitsData.find(u => u.id === Number(unitId));
+  if (!unit) return;
+  let firstMistakeIdx = -1;
+  unit.quiz.forEach((q, idx) => {
+    const chosen = selectedAnswers[`${unitId}_${idx}`];
+    if (chosen !== q.ans) {
+      delete selectedAnswers[`${unitId}_${idx}`];
+      if (firstMistakeIdx === -1) firstMistakeIdx = idx;
+    }
+  });
+  delete checkedQuizzes[unitId];
+  renderContent(true);
+  if (firstMistakeIdx !== -1) {
+    const targetEl = document.getElementById(`qcard_${unitId}_${firstMistakeIdx}`);
+    if (targetEl) targetEl.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+}
+
+function resetQuiz(unitId) {
+  const unit = unitsData.find(u => u.id === Number(unitId));
+  if (!unit) return;
+  unit.quiz.forEach((_, idx) => {
+    delete selectedAnswers[`${unitId}_${idx}`];
+  });
+  delete checkedQuizzes[unitId];
+  renderContent(true);
+}
+
+function getFeedbackMessage(pct) {
+  if (pct === 100) return "ممتاز جداً! إتقان كامل بنسبة 100% — عمل رائع ومشرّف.";
+  if (pct >= 80) return "أداء متميز جداً! راجع النقاط البسيطة لتصل إلى الدرجة الكاملة.";
+  if (pct >= 60) return "مستوى جيد! أعد قراءة الكلمات والمرادفات ثم جرّب الاختبار مرة أخرى.";
+  return "بداية جيدة! استمع للكلمات ببطء وراجع معانيها ثم أعد المحاولة بثقة.";
+}
+
+function renderContent(keepScroll = false) {
+  const scrollY = window.scrollY;
+  const query = document.getElementById("searchInput").value.trim().toLowerCase();
+  const container = document.getElementById("mainContainer");
+
+  if (query.length > 0) {
+    let html = `
+      <div class="unit-banner">
+        <div>
+          <h2>Search Results for "${query}"</h2>
+          <span class="ar-subtitle">نتائج البحث عبر جميع الوحدات والقصة</span>
+        </div>
+      </div>
+    `;
+    let totalMatches = 0;
+
+    unitsData.forEach(u => {
+      const allItems = [
+        ...u.vocab,
+        ...(u.realTalk || []).map(rt => ({ en: rt.en, pos: "Real Talk", ar: rt.ar, def: rt.meaning + " — Ex: " + rt.example }))
+      ];
+      const matched = allItems.filter(v => {
+        if (searchLang === "ar") {
+          return v.ar.toLowerCase().includes(query);
+        }
+        return v.en.toLowerCase().includes(query) || v.def.toLowerCase().includes(query);
+      });
+      if (matched.length > 0) {
+        totalMatches += matched.length;
+        html += `
+          <div class="section-card">
+            <div class="section-title">
+              <span>${u.title}</span>
+              <span class="section-tag">${matched.length} result(s)</span>
+            </div>
+            <div class="vocab-grid">
+              ${matched.map(v => `
+                <div class="vocab-card">
+                  <div>
+                    <div class="vocab-top">
+                      <div><span class="word-en">${v.en}</span><span class="pos-tag">${v.pos}</span></div>
+                      <button type="button" class="speak-btn" onclick="speakText('${escapeJs(v.en)}', this)">🔊 Listen</button>
+                    </div>
+                    <div class="word-ar">${v.ar}</div>
+                  </div>
+                  <div class="word-def">${v.def}</div>
+                </div>
+              `).join("")}
+            </div>
+          </div>
+        `;
+      }
+    });
+
+    if (totalMatches === 0) {
+      html += `<div class="section-card"><p>No matching words found for "<strong>${query}</strong>". Try another word or use the 🎤 voice search button.</p></div>`;
+    }
+
+    container.innerHTML = html;
+    updateHeroProgress();
+    return;
+  }
+
+  const u = unitsData.find(item => item.id === currentUnit);
+  const isChecked = !!checkedQuizzes[u.id];
+
+  let answeredCount = 0;
+  let correctCount = 0;
+  let mistakeItems = [];
+
+  u.quiz.forEach((q, idx) => {
+    const chosen = selectedAnswers[`${u.id}_${idx}`];
+    if (chosen !== undefined) answeredCount++;
+    if (isChecked) {
+      if (chosen === q.ans) {
+        correctCount++;
+      } else {
+        mistakeItems.push({
+          idx,
+          q: q.q,
+          chosenText: chosen !== undefined ? q.opts[chosen] : "Not answered",
+          correctText: q.opts[q.ans]
+        });
+      }
+    }
+  });
+
+  const pct = u.quiz.length > 0 ? Math.round((correctCount / u.quiz.length) * 100) : 0;
+
+  container.innerHTML = `
+    <div class="unit-banner">
+      <div>
+        <h2>${u.title}</h2>
+        <span class="ar-subtitle">${u.arTitle}</span>
+      </div>
+      <div class="unit-stats">
+        <span class="stat-pill">📚 ${u.vocab.length} Vocabulary Items</span>
+        <span class="stat-pill">🔄 ${u.synAnt.length} Syn / Ant Rows</span>
+        <span class="stat-pill">💬 ${(u.realTalk || []).length} Real Talk</span>
+        <span class="stat-pill">🧩 ${u.derivatives.length} Word Families (Enrichment)</span>
+        <span class="stat-pill">📝 ${u.quiz.length} Quiz Questions</span>
+      </div>
+    </div>
+
+    <section class="section-card">
+      <div class="section-title">
+        <span>1. Official Textbook Vocabulary (مفردات الكتاب الرسمية)</span>
+        <span class="section-tag">Official list • Click Card to Flip • Click 🔊 to Listen</span>
+      </div>
+      <div class="vocab-grid">
+        ${u.vocab.map((v, vIdx) => {
+          const cardKey = `${u.id}_v_${vIdx}`;
+          const isFlipped = !!flippedCards[cardKey];
+          const isStudied = !!studiedWords[cardKey];
+          return `
+            <div class="vocab-card ${isFlipped ? "flipped" : ""}" onclick="toggleFlipCard('${cardKey}', event)">
+              <div>
+                <div class="vocab-top">
+                  <div><span class="word-en">${v.en}</span><span class="pos-tag">${v.pos}</span></div>
+                  <button type="button" class="speak-btn" onclick="speakText('${escapeJs(v.en)}', this, '${cardKey}')">🔊</button>
+                </div>
+                ${!isFlipped ? `<div class="word-ar">${v.ar}</div>` : `<div class="word-ar">${v.ar}</div>`}
+              </div>
+              <div class="word-def">${v.def}</div>
+              <div class="card-flip-hint">
+                <span>${isFlipped ? "🔄 Click to flip front" : "🃏 Flip flashcard"}</span>
+                ${isStudied ? `<span class="mastered-badge">✓ Reviewed</span>` : ""}
+              </div>
+            </div>
+          `;
+        }).join("")}
+      </div>
+    </section>
+
+    <section class="section-card">
+      <div class="section-title">
+        <span>2. Synonyms &amp; Antonyms (المترادفات والمتضادات بالمعنى)</span>
+        <span class="section-tag">Meaning • Synonym • Antonym</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Word (الكلمة)</th>
+              <th>Synonym (المرادف ومعناه)</th>
+              <th>Antonym (المضاد ومعناه)</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${u.synAnt.map(row => `
+              <tr>
+                <td>
+                  <div class="cell-flex">
+                    <div><strong>${row.word}</strong><span class="ar-inline">${row.ar}</span></div>
+                    <button type="button" class="speak-btn" onclick="speakText('${escapeJs(row.word)}', this)">🔊</button>
+                  </div>
+                </td>
+                <td>
+                  <div class="cell-flex">
+                    <div><strong>${row.syn}</strong><span class="ar-inline">${row.synAr}</span></div>
+                    <button type="button" class="speak-btn" onclick="speakText('${escapeJs(row.syn)}', this)">🔊</button>
+                  </div>
+                </td>
+                <td>
+                  <div class="cell-flex">
+                    <div><strong>${row.ant}</strong><span class="ar-inline">${row.antAr}</span></div>
+                    <button type="button" class="speak-btn" onclick="speakText('${escapeJs(row.ant)}', this)">🔊</button>
+                  </div>
+                </td>
+              </tr>
+            `).join("")}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <div class="section-title">
+        <span>3. Word Families &amp; Word Families (Enrichment) (المشتقات اللغوية)</span>
+        <span class="section-tag">Additional word-family practice • Verb • Noun • Adjective</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Verb (الفعل)</th>
+              <th>Noun (الاسم)</th>
+              <th>Adjective (الصفة)</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${u.derivatives.map(d => `
+              <tr>
+                <td>
+                  <div class="cell-flex">
+                    <div><strong>${d.verb}</strong><span class="ar-inline">${d.vAr}</span></div>
+                    <button type="button" class="speak-btn" onclick="speakText('${escapeJs(d.verb)}', this)">🔊</button>
+                  </div>
+                </td>
+                <td>
+                  <div class="cell-flex">
+                    <div><strong>${d.noun}</strong><span class="ar-inline">${d.nAr}</span></div>
+                    <button type="button" class="speak-btn" onclick="speakText('${escapeJs(d.noun)}', this)">🔊</button>
+                  </div>
+                </td>
+                <td>
+                  <div class="cell-flex">
+                    <div><strong>${d.adj}</strong><span class="ar-inline">${d.aAr}</span></div>
+                    <button type="button" class="speak-btn" onclick="speakText('${escapeJs(d.adj)}', this)">🔊</button>
+                  </div>
+                </td>
+              </tr>
+            `).join("")}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <div class="section-title">
+        <span>4. Important Prepositions &amp; Expressions (حروف الجر والتعبيرات)</span>
+        <span class="section-tag">Prepositions • Phrases • Examples</span>
+      </div>
+      <div class="prep-grid">
+        ${u.prepositions.map(p => `
+          <div class="prep-item">
+            <div>
+              <div class="prep-en">${p.en}</div>
+              <div class="prep-ar">${p.ar}</div>
+            </div>
+            <button type="button" class="speak-btn" onclick="speakText('${escapeJs(p.en)}', this)">🔊</button>
+          </div>
+        `).join("")}
+      </div>
+    </section>
+
+    
+    
+    <section class="realtalk-section">
+      <div class="section-title">
+        <span>5. Real Talk — Everyday Conversation Expressions (تعبيرات المحادثة الواقعية في المنهج)</span>
+        <span class="section-tag" style="background:#fef3c7;color:#92400e;">Real Talk • Meanings • Spoken Examples</span>
+      </div>
+      <div class="realtalk-grid">
+        ${(u.realTalk || []).map(rt => `
+          <div class="rt-card">
+            <div>
+              <div class="rt-top">
+                <div class="rt-phrase">“${rt.en}”</div>
+                <button type="button" class="speak-btn" onclick="speakText('${escapeJs(rt.en)}', this)">🔊</button>
+              </div>
+              <div class="rt-ar">${rt.ar}</div>
+              <div class="rt-meaning" style="margin-top:4px;">${rt.meaning}</div>
+            </div>
+            <div class="rt-ex">
+              <div>
+                <div class="rt-ex-en">${rt.example}</div>
+                <div class="rt-ex-ar">${rt.exAr}</div>
+              </div>
+              <button type="button" class="speak-btn" onclick="speakText('${escapeJs(rt.example)}', this)">🔊</button>
+            </div>
+          </div>
+        `).join("")}
+      </div>
+    </section>
+
+    <section class="grammar-section">
+      <div class="section-title">
+        <span>6. Core Unit Grammar &amp; Usage (Egyptian First Preparatory • Grade 7)</span>
+        <span class="section-tag">Rules • Structure • Examples</span>
+      </div>
+      ${u.grammar ? `
+        <div class="grammar-intro">
+          <div><strong>Overview:</strong> ${u.grammar.summary}</div>
+          <span class="ar-rule-note">${u.grammar.arSummary}</span>
+        </div>
+        <div class="grammar-grid">
+          ${u.grammar.rules.map(r => `
+            <div class="grammar-card">
+              <div>
+                <div class="grammar-card-top">
+                  <div>
+                    <div class="grammar-topic">${r.topic}</div>
+                    <div class="grammar-ar">${r.ar}</div>
+                  </div>
+                  <button type="button" class="speak-btn" onclick="speakText('${escapeJs(r.topic + '. ' + r.example)}', this)">🔊</button>
+                </div>
+                <div class="grammar-formula" style="margin-top:8px;">${r.formula}</div>
+                <div class="grammar-exp" style="margin-top:8px;">${r.note}</div>
+              </div>
+              <div class="grammar-ex-box">
+                <div>
+                  <div class="grammar-ex-en">${r.example}</div>
+                  <div class="grammar-ex-ar">${r.exAr}</div>
+                </div>
+                <button type="button" class="speak-btn" onclick="speakText('${escapeJs(r.example)}', this)">🔊</button>
+              </div>
+            </div>
+          `).join("")}
+        </div>
+      ` : ""}
+    </section>
+
+    <section class="quiz-box">
+      <div class="quiz-header">
+        <h3>📝 ${u.title} — 20-Question Assessment</h3>
+        <div class="progress-pill">Answered: ${answeredCount} / ${u.quiz.length}</div>
+      </div>
+
+      ${u.quiz.map((q, qIdx) => {
+        const chosen = selectedAnswers[`${u.id}_${qIdx}`];
+        let cardClass = "q-card";
+        let feedbackHtml = "";
+
+        if (isChecked) {
+          if (chosen === undefined) {
+            cardClass += " card-unanswered";
+            feedbackHtml = `<div class="q-feedback" style="color:#b45309;">Unanswered — Correct answer: <strong>${q.opts[q.ans]}</strong></div>`;
+          } else if (chosen === q.ans) {
+            cardClass += " card-correct";
+            feedbackHtml = `<div class="q-feedback" style="color:var(--success);">✔ Correct!</div>`;
+          } else {
+            cardClass += " card-wrong";
+            feedbackHtml = `<div class="q-feedback" style="color:var(--danger);">✘ Incorrect — Correct answer: <strong>${q.opts[q.ans]}</strong></div>`;
+          }
+          if (q.explanation) feedbackHtml += `<div class="q-explanation"><strong>${q.skill || 'Learning skill'}:</strong> ${q.explanation}</div>`;
+        }
+
+        return `
+          <div class="${cardClass}" id="qcard_${u.id}_${qIdx}">
+            <div class="q-top">
+              <div class="q-text">${qIdx + 1}. ${q.q}</div>
+              <button type="button" class="speak-btn" onclick="speakQuestion('${u.id}', ${qIdx}, this)" title="Listen to question">🔊</button>
+            </div>
+            <div class="options-grid">
+              ${q.opts.map((opt, optIdx) => {
+                let btnClass = "opt-btn";
+                if (!isChecked && chosen === optIdx) {
+                  btnClass += " selected";
+                } else if (isChecked) {
+                  if (optIdx === q.ans) btnClass += " correct-ans";
+                  else if (optIdx === chosen && chosen !== q.ans) btnClass += " wrong-ans";
+                }
+                return `
+                  <button type="button" class="${btnClass}" ${isChecked ? "disabled" : ""} onclick="chooseOption('${u.id}', ${qIdx}, ${optIdx})">
+                    ${String.fromCharCode(65 + optIdx)}) ${opt}
+                  </button>
+                `;
+              }).join("")}
+            </div>
+            ${feedbackHtml}
+          </div>
+        `;
+      }).join("")}
+
+      <div class="quiz-actions">
+        <button type="button" class="check-btn" onclick="checkMyAnswers('${u.id}')">✅ Check My Answers</button>
+        <button type="button" class="reset-btn" onclick="resetQuiz('${u.id}')">🔄 Reset Quiz</button>
+      </div>
+
+      ${isChecked ? `
+        <div class="result-banner">
+          <div class="result-score">Your Score: ${correctCount} / ${u.quiz.length} (${pct}%)</div>
+          <div class="result-msg">${getFeedbackMessage(pct)}</div>
+        </div>
+        ${mistakeItems.length > 0 ? `
+          <div class="mistakes-bank">
+            <div class="mistakes-bank-header">
+              <h4>🎯 Automatic Mistakes Review Bank (${mistakeItems.length} item${mistakeItems.length > 1 ? "s" : ""} to master)</h4>
+              <button type="button" class="retry-mistakes-btn" onclick="retryMistakesOnly('${u.id}')">🔁 Retry Mistakes Only</button>
+            </div>
+            ${mistakeItems.map(m => `
+              <div class="mistake-item">
+                <div class="mistake-q">Q${m.idx + 1}. ${m.q}</div>
+                <div class="mistake-meta">
+                  <span style="color:#b91c1c;">✘ Your choice: ${m.chosenText}</span>
+                  <span style="color:#15803d;">✔ Correct answer: ${m.correctText}</span>
+                </div>
+              </div>
+            `).join("")}
+          </div>
+        ` : ""}
+      ` : ""}
+    </section>
+  `;
+
+  updateHeroProgress();
+
+  if (keepScroll) {
+    window.scrollTo(0, scrollY);
+  }
+}
+
+document.getElementById("searchInput").addEventListener("input", () => {
+  document.getElementById("voiceStatus").textContent = "";
+  renderContent();
+});
+
+renderTabs();
+renderContent();
+
+</script>
+</body>
+</html>
